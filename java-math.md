@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00+07:00
 title: "Java Math"
 group: "Java"
-sorts: 1
+sorts: 12
 terms: "programing"
 owner: Wafa Azizah
 description: "Penjelasan class Math dan contoh penerapannya di Java"
