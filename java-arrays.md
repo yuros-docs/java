@@ -180,7 +180,7 @@ Jika menggunakan `new`, pilih salah satu dari dua bentuk berikut:
 
 **Membuat dan mengakses array.**
 
-```
+```java
 String[] buah = {"Apel", "Pisang", "Ceri"};
 System.out.println(buah[0]); // Apel
 ```
@@ -189,7 +189,7 @@ System.out.println(buah[0]); // Apel
 
 **Mengambil elemen terakhir.**
 
-```
+```java
 int[] angka = {10, 20, 30, 40};
 System.out.println(angka[angka.length - 1]); // 40
 ```
@@ -198,7 +198,7 @@ System.out.println(angka[angka.length - 1]); // 40
 
 **Mengubah elemen.**
 
-```
+```java
 String[] buah = {"Apel", "Pisang", "Ceri"};
 buah[1] = "Mangga";
 System.out.println(buah[1]); // Mangga
@@ -208,7 +208,7 @@ System.out.println(buah[1]); // Mangga
 
 **Panjang array.**
 
-```
+```java
 String[] hewan = {"Kucing", "Ayam"};
 System.out.println(hewan.length); // 2
 ```
@@ -217,7 +217,7 @@ System.out.println(hewan.length); // 2
 
 **Membuat array dengan new.**
 
-```
+```java
 String[] warna = new String[2];
 warna[0] = "Merah";
 warna[1] = "Biru";
