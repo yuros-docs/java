@@ -1,0 +1,123 @@
+---
+date: 2026-12-28 T09:00:00+07:00
+title: "Java I/O Streams"
+group: "Java"
+sorts: 60
+terms: "programming"
+owner: Mutiara Firsty Medinna
+description: "Penjelasan dan contoh I/O Streams pada Java"
+---
+
+## General
+### I/O Streams
+- I/O Streams (Input/Output) dipakai untuk membaca dan menulis data. Beda dengan file yang hanya mengurus informasi dari file, stream membaca dan menulis isinya. Ada 2 jenis stream: byte stream unutuk data biner dan character stream untuk teks.
+  
+## Attribute
+- `read()`:	Membaca satu byte atau karakter
+- `write()`: Menulis data
+- `readLine()`:	Membaca satu baris
+- `newLine()`: Membuat baris baru
+- `flush()`: Mengosongkan buffer ke tujuan
+- `try`: Mencoba untuk menjalankan kode
+- `catch: Membenarkan yang error
+- `close()`: Menutup stream
+
+
+## Example
+
+### I/O Streams
+#### Code Snipet 1: Menulis byte, sebagai output stream
+```
+import java.io.*;
+
+public class Main {
+    public static void main(String[] args) throws IOException {
+        try (OutputStream out = new FileOutputStream("a.txt")) {
+            out.write(65); // huruf A
+        }
+    }
+}
+```
+#### Code Snipet 2: Menulis lalu membaca byte
+```
+import java.io.*;
+
+public class Main {
+    public static void main(String[] args) throws IOException {
+        try (FileWriter w = new FileWriter("a.txt")) {
+            w.write("Halo");
+        }
+        try (InputStream in = new FileInputStream("a.txt")) {
+            System.out.println((char) in.read()); // H
+        }
+    }
+}
+}
+```
+#### Code Snipet 3: Menulis teks (character stream)
+```
+import java.io.*;
+
+public class Main {
+    public static void main(String[] args) throws IOException {
+        try (FileWriter w = new FileWriter("b.txt")) {
+            w.write("Belajar Java");
+        }
+        System.out.println("Selesai");
+    }
+}
+```
+#### Code Snipet 4: Membaca teks (character stream)
+```
+import java.io.*;
+
+public class Main {
+    public static void main(String[] args) throws IOException {
+        try (FileWriter w = new FileWriter("b.txt")) {
+            w.write("Java");
+        }
+        try (Reader r = new FileReader("b.txt")) {
+            int c;
+            while ((c = r.read()) != -1) System.out.print((char) c);
+        }
+    }
+}
+```
+#### Code Snipet 5: Menangani yang error dengan try dan catch
+```
+import java.io.*;
+
+public class Main {
+    public static void main(String[] args) throws IOException {
+        try (FileWriter w = new FileWriter("in.txt")) {
+            w.write("Java");
+        }
+        try (FileInputStream in = new FileInputStream("in.txt")) {
+            System.out.println((char) in.read()); // J
+        }
+    }
+}
+}
+```
+
+## Security and Privacy
+- Jangan memakai nama file dari pengguna tanpa diperiksa terlebih dahulu.
+- Jangan menyimpan kata sandi di file teks biasa.
+
+## Technical Summary
+- `try-with-resources` yaitu untuk menutup stream secara otomatis.
+- Gunakan byte stream untuk data biner dan character stream untuk teks.
+
+## Spesifications
+- Bahasa: Java 9 atau lebih baru
+- Paket: `java.io`
+
+## Compability
+Teknologi | Keterangan | 
+| --- | --- | 
+| Windows, macOS, Linux | Didukung melalui JVM| 
+| Compiler online | Akses file bisa dibatasi | 
+
+
+## Reference
+- W3Schools. (n.d.). Java I/O streams. https://www.w3schools.com/java/java_io_streams.asp
