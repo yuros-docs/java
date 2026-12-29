@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 19:36:00 +0700
+date: 2026-12-25T19:36:00+0700
 title: Java Switch
 group: Java
 sorts: 15
@@ -185,8 +185,12 @@ Pernyataan `switch` memilih blok kode yang akan dijalankan berdasarkan nilai `ex
 ## Spesifications
 Pernyataan `switch` terdiri dari `expression`, `case`, `break`, dan `default`. Nilai `expression` dibandingkan dengan setiap `case`, lalu blok kode yang sesuai dijalankan. Pada seluruh contoh, nilai yang diperiksa bertipe `int`.
 
-## Compability
-Pernyataan `switch` pada materi ini merupakan bagian dari bahasa Java, sehingga dapat digunakan dalam pengembangan aplikasi desktop, server, maupun Android yang menggunakan Java.
+## Compatibility
+| Platform | Mendukung `switch` | Keterangan |
+|---|---|---|
+| Desktop | Ya | Aplikasi desktop berbasis Java |
+| Server | Ya | Aplikasi server berbasis Java |
+| Android | Ya | Aplikasi Android yang menggunakan Java |
 
 ## Reference
 W3Schools. (n.d.). *Java switch*. Retrieved December 25, 2026, from https://www.w3schools.com/java/java_switch.asp
