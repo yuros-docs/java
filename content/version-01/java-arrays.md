@@ -40,7 +40,7 @@ int[] myNum = {10, 20, 30, 40};
 
 **2. Mengakses Elemen Array (Access the Elements of an Array)**
 
-Untuk mengakses elemen dalam array, gunakan nomor indeks (`index`) dari elemen yang ingin diambil.
+Untuk mengakses elemen dalam array, gunakan nomor indeks (`index`) dari elemen yang mau diambil.
 
 Contoh:
 
