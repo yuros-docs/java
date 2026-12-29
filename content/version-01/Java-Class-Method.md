@@ -167,7 +167,7 @@ Method dapat digunakan untuk mengatur bagaimana data dalam class dibaca atau diu
 
 Method merupakan bagian dari class yang berisi perintah untuk menjalankan tugas tertentu. Method dapat menggunakan parameter untuk menerima data dan `return` untuk mengembalikan hasil. Method juga bisa dibuat dengan kata kunci `static`
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
