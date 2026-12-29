@@ -2,10 +2,10 @@
 date: 2026-12-24T09:00:00+07:00
 title: "threads"
 group: "java"
-sorts: 37
+sorts: 
 terms: "programing"
 owner: Aston Kelana Untara
-description: "content description"
+description: "dokumentasi threads java"
 ---
 
 ## General
@@ -38,13 +38,15 @@ description: "content description"
 ## Example
 
 [Snippet 1: Membuat RegExp dan hasMatch()]
+```
 void main() {
   RegExp digits = RegExp(r'\d');
   print(digits.hasMatch('Room 12'));   // Output: true
   print(digits.hasMatch('Kitchen'));   // Output: false
 }
-
+```
 [Snippet 2: Pola Validasi PIN & Opsi caseSensitive]
+```
 void main() {
   RegExp pin = RegExp(r'^\d{4}$');
   print(pin.hasMatch('1234'));         // Output: true
@@ -54,8 +56,9 @@ void main() {
   RegExp cat = RegExp(r'cat', caseSensitive: false);
   print(cat.hasMatch('My CAT is black')); // Output: true
 }
-
+```
 [Snippet 3: Mencari Kecocokan dengan firstMatch() dan allMatches()]
+```
 void main() {
   RegExp number = RegExp(r'\d+');
   RegExpMatch? match = number.firstMatch('Order 45 has 3 items');
@@ -69,8 +72,9 @@ void main() {
   List colors = word.allMatches(text).map((m) => m.group(0)!).toList();
   print(colors);                       // Output: [red, green, blue]
 }
-
+```
 [Snippet 4: Mengambil Bagian Teks dengan Groups & Named Groups]
+```
 void main() {
   RegExp datePattern = RegExp(r'(\d{4})-(\d{2})-(\d{2})');
   RegExpMatch? dateMatch = datePattern.firstMatch('The party is on 2026-12-24.');
@@ -87,8 +91,9 @@ void main() {
     print(emailMatch.namedGroup('domain')); // Output: example.com
   }
 }
-
+```
 [Snippet 5: Mengganti dan Memecah Teks (replaceAll, split, contains)]
+```
 void main() {
   String phone = 'Call 555-123-4567 now';
   String hidden = phone.replaceAll(RegExp(r'\d'), '*');
@@ -98,6 +103,7 @@ void main() {
   print(fruits.split(RegExp(r'[,;\s]+'))); // Output: [apple, banana, cherry, kiwi]
   print(fruits.contains(RegExp(r'\d')));   // Output: false
 }
+```
 
 ## Security and Privacy
 
@@ -139,14 +145,12 @@ Java threads are governed by the Java Language Specification (JLS Chapter 17), t
 
 ## Compability
 
-- Class `java.lang.Thread`: Tersedia sejak Java 1.0 (JDK 1.0) dan didukung di
-  semua versi Java (Java 8, 11, 17, 21, hingga versi terbaru).
-- Interface `java.lang.Runnable`: Tersedia sejak Java 1.0 (JDK 1.0) dan
-  menjadi Functional Interface sejak Java 8 (mendukung ekspresi Lambda).
-- Method `start()`, `run()`, `isAlive()`: Semua tersedia sejak Java 1.0 dan
-  kompatibel secara penuh lintas sistem operasi (Windows, macOS, Linux) karena
-  dikelola oleh Java Virtual Machine (JVM).
+| Komponen | Jenis | Ketersediaan Awal | Dukungan & Kompatibilitas |
+| :--- | :--- | :--- | :--- |
+| `java.lang.Thread` | Class | Java 1.0 (JDK 1.0) | Didukung di semua versi Java (Java 8, 11, 17, 21, hingga versi terbaru). |
+| `java.lang.Runnable` | Interface | Java 1.0 (JDK 1.0) | Menjadi *Functional Interface* sejak Java 8 (mendukung ekspresi Lambda). |
+| `start()`, `run()`, `isAlive()` | Method | Java 1.0 | Kompatibel secara penuh lintas sistem operasi (Windows, macOS, Linux) karena dikelola oleh Java Virtual Machine (JVM). |
 
 ## Reference
 
-w3schools.com
+W3Schools. (n.d.). HTML cite attribute. https://www.w3schools.com/java/java_threads.asp
