@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Java Iterator"
-group: ""
+group: "Java"
 sorts: 1
 terms: "programming"
 owner: Laras Kinanthi Annanto
