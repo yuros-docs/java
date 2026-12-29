@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: Java Arrays
-group: Java
+date: 2026-12-28T20:38:00+07:00
+title: "Java Arrays"
+group: "Java"
 sorts: 19
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Declaring, accessing and changing arrays in Java
+description: "Declaring, accessing and changing arrays in Java"
 ---
 
 ## General
