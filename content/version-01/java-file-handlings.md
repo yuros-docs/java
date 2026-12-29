@@ -2,13 +2,15 @@
 
 | Properti | Nilai |
 | :--- | :--- |
-| date | 2026-12-27 |
+| date | 2026-12-27 T09: 00 : 00+07 :00 |
 | title | Java files handling |
 | group | 3C |
-| sorts | 5 |
-| terms | "programing" |
+| sorts | 56, 57, 58, 59, 60 |
+| terms | programing |
 | owner | Sabrina Aulia Hafazah |
 | description | Penjelasan java files handling (membuat, menulis, membaca, mendapatkan informasi, dan menghapus file)|
+
+---
 
 ## General
 
@@ -295,11 +297,13 @@ Java files menggunakan beberapa class dan cara yang mempunyai fungsi berbeda dal
 
 ## Compability
 
-Java files bisa digunakan bersama berbagai sistem operasi dan teknologi pengembangan Java. Penggunaan path file perlu disesuaikan dengan sistem operasi yang digunakan. Di windows, tanda garis miring terbalik (\) ditulis dua kali (\\) agar bisa digunakan sebagai karakter path, untuk mac dan linux bisa ditulis seperti berikut : File myObj = new File("/Users/name/filename.txt");
+| Sistem Operasi | Format Path File | Keterangan |
+|---|---|---|
+| Windows | `C:\\Users\\name\\filename.txt` | Menggunakan garis miring terbalik (`\\`) yang ditulis dua kali dalam string Java. |
+| macOS | `/Users/name/filename.txt` | Menggunakan garis miring biasa (`/`). |
+| Linux | `/home/name/filename.txt` | Menggunakan garis miring biasa (`/`). |
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 
 - W3Schools. (n.d.). Java files. https://www.w3schools.com/java/java_files.asp
 
