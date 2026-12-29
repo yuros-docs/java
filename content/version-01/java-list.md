@@ -57,7 +57,11 @@ Beberapa karakteristik List:
 import java.util.List;
 import java.util.ArrayList;
 
-List<String> buah = new ArrayList<>();
+public class Main {
+    public static void main(String[] args) {
+        List<String> buah = new ArrayList<>();
+    }
+}
 ```
 
 Contoh tersebut menunjukkan bahwa List merupakan interface, sedangkan ArrayList adalah class yang digunakan untuk membuat objek.
@@ -68,22 +72,29 @@ Contoh tersebut menunjukkan bahwa List merupakan interface, sedangkan ArrayList 
 import java.util.List;
 import java.util.ArrayList;
 
-List<String> buah = new ArrayList<>();
+public class Main {
+    public static void main(String[] args) {
+        List<String> buah = new ArrayList<>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add("Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add("Mangga");
 
-System.out.println("Buah pertama: " + buah.get(0));
-System.out.println("Buah kedua: " + buah.get(1));
+        System.out.println("Buah pertama: " + buah.get(0));
+        System.out.println("Buah kedua: " + buah.get(1));
+    }
+}
 ```
+
 **Output:**
 
 ```text
 Buah pertama: Apel
 Buah kedua: Jeruk
 ```
+
 **Penjelasan:**
+
 Method `get()` digunakan untuk mengambil elemen berdasarkan indeks. Indeks pertama dalam List dimulai dari 0.
 
 ### Code Snippet 3: Mengganti Elemen List
@@ -92,15 +103,19 @@ Method `get()` digunakan untuk mengambil elemen berdasarkan indeks. Indeks perta
 import java.util.List;
 import java.util.ArrayList;
 
-List<String> buah = new ArrayList<>();
+public class Main {
+    public static void main(String[] args) {
+        List<String> buah = new ArrayList<>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add("Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add("Mangga");
 
-buah.set(1, "Pisang");
+        buah.set(1, "Pisang");
 
-System.out.println(buah);
+        System.out.println(buah);
+    }
+}
 ```
 
 **Output:**
@@ -110,6 +125,7 @@ System.out.println(buah);
 ```
 
 **Penjelasan:**
+
 Method `set()` digunakan untuk mengganti elemen pada posisi tertentu. Pada contoh ini, elemen Jeruk diganti menjadi Pisang pada indeks 1.
 
 ### Code Snippet 4: Menghapus Elemen List
@@ -118,15 +134,19 @@ Method `set()` digunakan untuk mengganti elemen pada posisi tertentu. Pada conto
 import java.util.List;
 import java.util.ArrayList;
 
-List<String> buah = new ArrayList<>();
+public class Main {
+    public static void main(String[] args) {
+        List<String> buah = new ArrayList<>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add("Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add("Mangga");
 
-buah.remove(1);
+        buah.remove(1);
 
-System.out.println(buah);
+        System.out.println(buah);
+    }
+}
 ```
 
 **Output:**
@@ -145,13 +165,17 @@ Method `remove()` digunakan untuk menghapus elemen berdasarkan indeks. Pada cont
 import java.util.List;
 import java.util.ArrayList;
 
-List<String> buah = new ArrayList<>();
+public class Main {
+    public static void main(String[] args) {
+        List<String> buah = new ArrayList<>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add("Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add("Mangga");
 
-System.out.println("Jumlah elemen: " + buah.size());
+        System.out.println("Jumlah elemen: " + buah.size());
+    }
+}
 ```
 
 **Output:**
@@ -166,9 +190,16 @@ Method `size()` digunakan untuk menghitung jumlah elemen yang tersimpan di dalam
 
 ## Security and Privacy
 
+Beberapa hal yang perlu diperhatikan terkait keamanan dan privasi dalam penggunaan List di Java:
+
+- **Validasi Data:** Pastikan data yang dimasukkan ke dalam List sesuai dengan kebutuhan program.
+- **Perlindungan Data:** Hindari menyimpan informasi pribadi atau data sensitif tanpa perlindungan yang sesuai.
+- **Kontrol Akses:** Batasi akses terhadap List apabila berisi data yang tidak boleh diubah oleh sembarang pengguna.
+- **Pengelolaan Data:** Periksa data sebelum menghapus atau mengganti elemen agar tidak terjadi perubahan yang tidak diinginkan.
+
 ## Technical Summary
 
-List bentuk interface dalam Java Collections Framework yang digunakan untuk menyimpan kumpulan data berurutan. List memungkinkan elemen diakses melalui indeks dan memperbolehkan data yang sama.
+List merupakan interface dalam Java Collections Framework yang digunakan untuk menyimpan kumpulan data berurutan. List memungkinkan elemen diakses melalui indeks dan memperbolehkan data yang sama.
 
 List memiliki beberapa method, seperti `add()`, `get()`, `set()`, `remove()`, dan `size()`.
 
@@ -193,5 +224,3 @@ List dapat digunakan bersama class yang mengimplementasikannya.
 ## Reference
 
 W3Schools. (n.d.). *Java List*. https://www.w3schools.com/java/java_list.asp
-
-
