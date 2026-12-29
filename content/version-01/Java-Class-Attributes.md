@@ -187,7 +187,7 @@ Class dan object tidak secara langsung berkaitan dengan keamanan data. Namun, pe
 
 Class digunakan sebagai rancangan untuk membuat object. Object merupakan hasil dari class yang memiliki atribut dan method. Dari satu class, program dapat membuat beberapa object dengan nilai yang berbeda.
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
