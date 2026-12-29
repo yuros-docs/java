@@ -179,7 +179,7 @@ Atribut dapat menyimpan berbagai informasi, termasuk data pengguna. Jika atribut
 
 Atribut merupakan variabel yang terdapat di dalam class dan digunakan untuk menyimpan data object. Atribut dapat menggunakan berbagai tipe data, seperti `String`, `int`, `double`, dan `boolean`.
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
