@@ -110,4 +110,4 @@ Tambah dan cari O(log n).
 | Android | Didukung |
 
 ## Reference
-W3School. (n.d.). *Java TreeSet*. https://www.w3schools.com/java/java_treeset.asp
+W3Schools. (n.d.). *Java TreeSet*. https://www.w3schools.com/java/java_treeset.asp
