@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:45:00 +0700
+date: 2026-12-28T23:45:00 +0700
 title: Java HashSet
 group: JAVA
 sorts: 32
@@ -97,14 +97,16 @@ Tidak thread-safe, dan data sensitif tetap harus dilindungi.
 ## Technical Summary
 Tambah dan cari rata-rata O(1)
 
-## Specifications
-Paket java.util.
+## Spesifications
+- Package: java.util
+- Jenis: Class
+- Implements: Set
 
-## Compatibility
+## Compability
 | Teknologi | Status |
 | --- | --- |
 | Java SE 7+ | Didukung |
 | Android | Didukung |
 
 ## Reference
-https://www.w3schools.com/java/java_hashset.asp
+W3Schools. (n.d.). *Java HashSet* https://www.w3schools.com/java/java_hashset.asp
