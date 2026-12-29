@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "Java Iterator"
-group: ""
+title: "java iterator"
+group: "java"
 sorts: 1
 terms: "programming"
 owner: Laras Kinanthi Annanto
-description: "Menulusuri dan menghapus isi koleksi dengan Iterator di Java"
+description: "menulusuri dan menghapus isi koleksi dengan Iterator di Java"
 ---
 
 ## General
