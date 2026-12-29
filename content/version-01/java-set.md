@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:30:00 +0700
+date: 2026-12-28T23:30:00 +0700
 title: Java Set
 group: JAVA
 sorts: 32
@@ -98,12 +98,12 @@ Tidak thread-safe, dan data sensitif tetap harus dilindungi.
 ## Technical Summary
 O(1) rata-rata pada HashSet.
 
-## Specifications
+## Spesifications
 - Package: java.util
 - Jenis: Interface
 - Implementasi: HashSet, TreeSet, LinkedHashSet
 
-## Compatibility
+## Compability
 | Teknologi | Status |
 | --- | --- |
 | Java SE 7+ | Didukung |
