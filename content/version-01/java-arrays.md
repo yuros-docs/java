@@ -239,6 +239,7 @@ System.out.println(warna[1]); // Biru
 ## Compability
 
 ---
+none.
 
 ## Reference
 
