@@ -1,46 +1,93 @@
 ---
-Date: 2026-12-28
-Title: "Java For Loop"
-Group: "Java"
-Sorts: 17
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan struktur perulangan Java For Loop meliputi For Loop dasar, Nested Loops, For-Each Loop, dan contoh penerapannya."
+date: 2026-12-28
+title: "Java For Loop"
+group: "Java"
+sorts: 17
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan struktur perulangan Java For Loop meliputi For Loop dasar, Nested Loops, For-Each Loop, dan contoh penerapannya."
 ---
 
 ## General
-Perulangan `for` dalam bahasa pemrograman Java digunakan ketika jumlah iterasi atau perulangan blok kode sudah diketahui secara pasti [1.3.1]. Selain perulangan `for` standar, Java juga mendukung perulangan bersarang (*Nested Loops*) untuk memproses struktur multidimensi serta perulangan `for-each` untuk menelusuri elemen di dalam array atau koleksi secara ringkas [1.3.2, 1.4.1].
+Perulangan `for` dalam bahasa pemrograman Java digunakan ketika jumlah iterasi atau perulangan blok kode sudah diketahui secara pasti. Selain perulangan `for` standar, Java juga mendukung perulangan bersarang (*Nested Loops*) untuk memproses struktur multidimensi serta perulangan `for-each` untuk menelusuri elemen di dalam array atau koleksi secara ringkas.
 
 ## Attribute
 Beberapa komponen dan variasi utama dalam modul Java For Loop meliputi:<br>
-• Statement 1 (Inisialisasi): Dijalankan satu kali sebelum eksekusi blok kode dimulai untuk mendeklarasikan variabel penghitung [1.3.1].<br>
-• Statement 2 (Kondisi): Menentukan syarat berjalannya blok kode; perulangan berhenti saat kondisi bernilai `false` [1.3.1].<br>
-• Statement 3 (Increment/Decrement): Dijalankan setiap kali blok kode selesai dieksekusi untuk memperbarui nilai penghitung [1.3.1].<br>
-• Nested Loops: Perulangan di dalam perulangan (*outer loop* dan *inner loop*), di mana *inner loop* dieksekusi penuh pada setiap satu iterasi *outer loop* [1.4.1].<br>
-• For-Each Loop (`for (type variable : arrayname)`): Sintaksis khusus untuk membaca seluruh elemen array secara berurutan tanpa menggunakan indeks [1.3.2].<br>
+• Statement 1 (Inisialisasi): Dijalankan satu kali sebelum eksekusi blok kode dimulai untuk mendeklarasikan variabel penghitung.<br>
+• Statement 2 (Kondisi): Menentukan syarat berjalannya blok kode; perulangan berhenti saat kondisi bernilai `false`.<br>
+• Statement 3 (Increment/Decrement): Dijalankan setiap kali blok kode selesai dieksekusi untuk memperbarui nilai penghitung.<br>
+• Nested Loops: Perulangan di dalam perulangan (*outer loop* dan *inner loop*), di mana *inner loop* dieksekusi penuh pada setiap satu iterasi *outer loop*.<br>
+• For-Each Loop (`for (type variable : arrayname)`): Sintaksis khusus untuk membaca seluruh elemen array secara berurutan tanpa menggunakan indeks.<br>
 
 ## Example
 
-Contain of example of code
+### code snippet 1
+```java
+public class Main {
+  public static void main(String[] args) {
+    for (int i = 0; i < 5; i++) {
+      System.out.println("For Loop dasar: " + i);
+    }
+  }
+}
+```
 
-### Contoh 1
-![Java-For-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop1.png)
+### code snippet 2
+```java
+public class Main {
+  public static void main(String[] args) {
+    for (int i = 0; i <= 10; i += 2) {
+      System.out.println("Bilangan genap: " + i);
+    }
+  }
+}
+```
 
-### Contoh 2
-![Java-For-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop2.png)
+### code snippet 3
+```java
+public class Main {
+  public static void main(String[] args) {
+    for (int i = 1; i <= 2; i++) {
+      System.out.println("Outer: " + i);
+      for (int j = 1; j <= 3; j++) {
+        System.out.println("  Inner: " + j);
+      }
+    }
+  }
+}
+```
 
-### Contoh 3
-![Java-For-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop3.png)
+### code snippet 4
+```java
+public class Main {
+  public static void main(String[] args) {
+    String[] daftarBuku = {"Algoritma", "Basis Data", "Struktur Data", "Jaringan"};
+    for (String buku : daftarBuku) {
+      System.out.println("Buku: " + buku);
+    }
+  }
+}
+```
 
-### Contoh 4
-![Java-For-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop4.png)
+### code snippet 5
+```java
+public class Main {
+  public static void main(String[] args) {
+    int angka = 2;
+    for (int i = 1; i <= 5; i++) {
+      System.out.println(angka + " x " + i + " = " + (angka * i));
+    }
+  }
+}
+```
 
-### Contoh 5
-![Java-For-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/java/images/java-for-loop5.png)
+## Security and Privacy
+• Pencegahan Infinite Loop (Denial of Service): Kondisi berhenti (*Statement 2*) dan pembaruan nilai (*Statement 3*) harus dipastikan selalu menuju titik akhir yang valid agar program tidak terjebak dalam perulangan tanpa batas yang menghabiskan memori dan CPU server.<br>
+• Validasi Batas Indeks Array: Saat menggunakan `for` loop berbasis indeks untuk mengakses array atau input eksternal, batas kondisi wajib disesuaikan dengan ukuran data (`.length`) guna mencegah pengecualian `ArrayIndexOutOfBoundsException`.
 
 ## Technical Summary
-• Efisiensi Iterasi Terukur: Penggunaan `for` loop standar memberikan kendali penuh terhadap indeks awal, langkah kenaikan, dan batas akhir iterasi dibandingkan `while` loop [1.3.1, 1.3.2].<br>
-• Keterbatasan For-Each Loop: Perulangan `for-each` hanya membaca nilai elemen secara berurutan (*read-only* terhadap struktur indeks) sehingga tidak cocok digunakan jika program perlu mengubah isi array berdasarkan nomor indeksnya [1.3.2].
+• Efisiensi Iterasi Terukur: Penggunaan `for` loop standar memberikan kendali penuh terhadap indeks awal, langkah kenaikan, dan batas akhir iterasi dibandingkan `while` loop.<br>
+• Keterbatasan For-Each Loop: Perulangan `for-each` hanya membaca nilai elemen secara berurutan (*read-only* terhadap struktur indeks) sehingga tidak cocok digunakan jika program perlu mengubah isi array berdasarkan nomor indeksnya.
 
 ## Spesifications
 • The Java Language Specification (JLS §14.14 — The `for` Statement) — Spesifikasi resmi Oracle untuk konstruksi *basic for statement* dan *enhanced for statement* (`for-each`).<br>
@@ -55,4 +102,4 @@ Contain of example of code
 | Windows / macOS / Linux | Didukung Penuh | Berjalan lintas platform di atas Java Virtual Machine (JVM). |
 
 ## Reference
-• Refsnes Data. (2026). Java For Loop. W3Schools. w3schools.com [1.3.1]<br>
+• Refsnes Data. (2026). Java For Loop. W3Schools. w3schools.com<br>
