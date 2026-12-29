@@ -1,15 +1,15 @@
 ---
-date: 2026-12-24 09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Java Problem Solving"
 group: "Java"
-sorts: 26 
+sorts: 52 
 terms: "programming"
 owner: Susilawati
 description: "Pembahasan mengenai java problem solving"
 ---
 
-# General
-## 1. Pengertian Problem Solving
+## General
+### 1. Pengertian Problem Solving
 `Problem Solving` adalah proses menyelesaikan masalah menggunakan program.
 Dalam Java, kita dapat menggunakan variabel, operator, kondisi, perulangan, array, dan method untuk menyelesaikan masalah.
 Ada empat langkah utama dalam menyelesaikan masalah:
@@ -18,13 +18,13 @@ Ada empat langkah utama dalam menyelesaikan masalah:
 3. Menulis kode.
 4. Menguji kode.
 
-## 2. Contoh Permasalahan
+### 2. Contoh Permasalahan
 Contoh masalah yang digunakan adalah mengubah suhu Celsius menjadi Fahrenheit.
 Rumus yang digunakan:
 `fahrenheit = celsius * 9 / 5 + 32`
 Misalnya, suhu 25 Celsius menghasilkan 77.0 Fahrenheit.
 
-## 3. Langkah 1: Memahami Masalah
+### 3. Langkah 1: Memahami Masalah
 Sebelum membuat kode, kita perlu mengetahui input dan output yang diinginkan.
 - **Input:** Suhu Celsius, misalnya 25.
 - **Output:** Hasil konversi menjadi Fahrenheit.
@@ -34,7 +34,7 @@ Perhitungan:
 45 + 32 = 77
 Jadi, 25 Celsius sama dengan 77 Fahrenheit.
 
-## 4. Langkah 2: Merencanakan Solusi
+### 4. Langkah 2: Merencanakan Solusi
 Sebelum menulis kode Java, kita dapat membuat langkah-langkah sederhana yang disebut `pseudocode`.
 **Contoh:**
 ```text
@@ -44,7 +44,7 @@ Tampilkan hasil
 ```
 `Pseudocode` digunakan untuk merencanakan program sebelum menulis kode sebenarnya.
 
-## 5. Langkah 3: Menulis Kode
+### 5. Langkah 3: Menulis Kode
 Setelah membuat rencana, langkah berikutnya adalah menulis kode Java.
 **Contoh:**
 ```java
@@ -60,7 +60,7 @@ public class Main {
 ```text
 25 Celsius = 77.0 Fahrenheit
 ```
-## 6. Langkah 4: Menguji Kode
+### 6. Langkah 4: Menguji Kode
 Setelah kode dibuat, program perlu diuji menggunakan beberapa nilai berbeda.
 Pengujian dilakukan untuk memastikan hasil program sudah benar.
 Pada contoh sebelumnya, terdapat masalah ketika suhu yang digunakan adalah 37 Celsius karena pembagian bilangan bulat dapat menghilangkan angka desimal.
@@ -91,14 +91,14 @@ public class Main {
 ```
 Setelah diperbaiki, program dapat menghasilkan nilai yang benar untuk semua pengujian tersebut.
 
-# 2. Attributes
+## Attributes
 - Input dan output: data masuk dan hasil.
 - *Pseudocode*: rencana dalam bahasa biasa.
 - `int` dan `double`: tipe angka.
 - Method: memudahkan pengujian berulang.
 - 
-# Example
-## Contoh 1. Menghitung Jumlah Buku
+## Example
+### code snipet 1: Menghitung Jumlah Buku
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -114,7 +114,7 @@ public class Main {
 **Penjelasan:**
 Program digunakan untuk menampilkan jumlah buku.
 
-## Contoh 2. Menghitung Total Buku
+## code snipet: 2 Menghitung Total Buku
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -131,7 +131,7 @@ public class Main {
 **Penjelasan:**
 Program digunakan untuk menghitung total buku.
 
-## Contoh 3. Menghitung Sisa Buku
+### code snipet 3: Menghitung Sisa Buku
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -148,7 +148,7 @@ public class Main {
 **Penjelasan:**
 Program digunakan untuk menghitung jumlah buku yang tersisa setelah dipinjam.
 
-## Contoh 4. Memeriksa Ketersediaan Buku
+## code snipet: Memeriksa Ketersediaan Buku
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -166,7 +166,7 @@ Buku tersedia
 **Penjelasan:**
 Program digunakan untuk memeriksa apakah buku masih tersedia.
 
-## Contoh 5. Menghitung Rata-Rata Peminjaman
+## code snipet 5: Menghitung Rata-Rata Peminjaman
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -184,15 +184,15 @@ public class Main {
 **Penjelasan:**
 Program digunakan untuk menghitung rata-rata jumlah peminjaman buku per hari.
 
-# Security and Privacy
+## Security and Privacy
 
 Validasi input penting agar program tidak salah menghitung data perpustakaan.
 
-# Technical Summary
+## Technical Summary
 
 Empat langkah: pahami, rencanakan, kodekan, dan uji. Gunakan tipe angka yang tepat.
 
-# Compatibility
+## Compatibility
 
 | Teknologi | Keterangan |
 |---|---|
@@ -200,5 +200,5 @@ Empat langkah: pahami, rencanakan, kodekan, dan uji. Gunakan tipe angka yang tep
 | IDE | Dapat ditulis di VS Code atau IntelliJ IDEA. |
 | Scanner | Dapat membaca input pengguna. |
 
-# Reference
-W3Schools. (n.d.). *Java Problem Solving*. https://www.w3schools.com/java/java_problem_solving.asp
+## Reference
+W3Schools. (n.d.). *Java Problem Solving*. Retrieved December 28, 2026, from https://www.w3schools.com/java/java_problem_solving.asp
