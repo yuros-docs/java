@@ -1,11 +1,11 @@
 ---
-date: 18-12-2026
-title: Loop Through an Array
-group: Java
+date: 2026-12-28T20:38:00+07:00
+title: "Loop Through an Array"
+group: "Java"
 sorts: 19
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Iterating over array elements with for and for-each loops in Java
+description: "Iterating over array elements with for and for-each loops in Java"
 ---
 
 ## General
