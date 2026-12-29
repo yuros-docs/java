@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:59:00 +0700
+date: 2026-12-28T23:59:00 +0700
 title: Java TreeSet
 group: JAVA
 sorts: 32
@@ -98,12 +98,12 @@ Tidak thread-safe, dan data sensitif tetap harus dilindungi.
 ## Technical Summary
 Tambah dan cari O(log n).
 
-## Specifications
+## Spesifications
 - Package: java.util
 - Jenis: Class
 - Implements: Set
 
-## Compatibility
+## Compability
 | Teknologi | Status |
 | --- | --- |
 | Java SE 7+ | Didukung |
