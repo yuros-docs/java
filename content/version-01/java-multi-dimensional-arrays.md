@@ -250,7 +250,8 @@ for (int[] row : myNumbers) {
 ## Compability
 
 ---
+none.
 
 ## Reference
 
-W3schools. (nd). Array multidimensi Java . Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_multi.asp
+Java multidimensional arrays. (nd). Array multidimensi Java . Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_multi.asp
