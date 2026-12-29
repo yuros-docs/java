@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 15:15:00 +0700
+date: 2026-12-24T09:00:00+07:00
 title: "Java Class Methods"
 group: "Java"
 sorts: 29
