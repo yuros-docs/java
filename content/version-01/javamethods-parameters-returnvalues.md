@@ -1,16 +1,11 @@
-**date: 2026-12-26**
-
-**title: "Java Methods, Parameters, dan Return Values"**
-
-**group: "Java"**
-
-**sorts: 3**
-
-**terms: "programing"**
-
-**owner: Puja Rahma Andini**
-
-description: "Dokumentasi dasar pembuatan dan pemanggilan metode di Java, penggunaan parameter serta argumen, percabangan di dalam metode, dan nilai kembalian (return values)."
+---
+date: 2026-12-26T20:00:00+07:00
+title: "Java Methods, Parameters, dan Return Values"
+group: "Java"
+sorts: 20, 22, 23
+terms: "programing"
+owner: puja rahma andini
+description: "Dokumentasi dasar pembuatan dan pemanggilan metode di Java, penggunaan parameter serta argumen, percabangan di dalam metode, dan nilai kembalian (return values) "
 ---
 
 ## General
@@ -25,10 +20,11 @@ Return Values: kata kunci void menunjukan bahwa metode tersebut tidak boleh meng
 ## Attribute
 Topik: Java Core / Methods, Parameters, & Return Values
 Cakupan: Gabungan materi metode dasar, parameter, if...else, dan return (5 contoh kode dari materi acuan)
+
 ## Example
-Conain of example of code
+
 ### contoh 1 Di dalam main, panggil myMethod()
-public class Main {
+```public class Main {
   static void myMethod() {
     System.out.println("I just got executed!");
   }
@@ -37,9 +33,10 @@ public class Main {
     myMethod();
   }
 }
+```
 
-###  contoh 2 Suatu metode dipanggil beberapa kali.
-public class Main {
+### contoh 2 Suatu metode dipanggil beberapa kali.
+```public class Main {
   static void myMethod() {
     System.out.println("I just got executed!");
   }
@@ -50,9 +47,9 @@ public class Main {
     myMethod();
   }
 }
-
+```
 ###  Contoh 3: metode yang menerima parameter Stringbernama fname
-public class Main {
+```public class Main {
   static void myMethod(String fname) {
     System.out.println(fname + " Refsnes");
   }
@@ -63,9 +60,9 @@ public class Main {
     myMethod("Anja");
   }
 } 
-
+```
 ###  Contoh 4: parameter diteruskan ke suatu metode
-public class Main {
+```public class Main {
   static void myMethod(String fname, int age) {
     System.out.println(fname + " is " + age);
   }
@@ -76,9 +73,9 @@ public class Main {
     myMethod("Anja", 31);
   }
 }
-
+```
 ###  Contoh 5: mengembalikan jumlah dari dua parameter suatu metode
-public class Main {
+```public class Main {
   static int myMethod(int x, int y) {
     return x + y;
   }
@@ -87,7 +84,7 @@ public class Main {
     System.out.println(myMethod(5, 3));
   }
 }
-
+```
 ## Security and Privacy
 Pada contoh latihan ini tidak ada dampak privasi karena seluruh argumen bersifat statis dan tidak memproses data pengguna nyata.
 ## Technical Summary
@@ -97,7 +94,6 @@ Dokumentasi ini mengacu pada sintaks dasar Java SE (deklarasi kelas Main, metode
 ## Compability
 Konsep metode, parameter, percabangan if...else, dan return ini kompatibel penuh di seluruh ekosistem JDK/JVM (Java SE) modern maupun lama, serta dapat digunakan pada pengembangan Android berbasis Java dan proyek build seperti Maven atau Gradle. Perbedaan utama pada teknologi lain hanya terletak pada aturan packaging, framework (seperti Spring), atau entry point aplikasi.
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-W3Schools. (n.d.). Java Methods. W3Schools.
-W3Schools. (n.d.). Java Method Parameters. W3Schools.
-W3Schools. (n.d.). Java Method Return Values. W3Schools.
+- W3Schools. (n.d.). Java Methods. W3Schools.
+- W3Schools. (n.d.). Java Method Parameters. W3Schools.
+- W3Schools. (n.d.). Java Method Return Values. W3Schools.
