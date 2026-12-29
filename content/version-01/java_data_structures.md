@@ -3,7 +3,7 @@ date: 2026-12-29
 title: "Java Data Structures"
 group: "Java"
 sorts: 123
-terms: "programing"
+terms: "programming"
 owner: Dimas Adikara Syamsuddin
 description: "Penjelasan dan contoh dari Java Data Structures."
 ---
