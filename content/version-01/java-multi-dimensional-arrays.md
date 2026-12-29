@@ -249,8 +249,9 @@ for (int[] row : myNumbers) {
 
 ## Compability
 
----
-none.
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 
