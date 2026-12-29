@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: Real-Life Example
-group: Java
+date: 2026-12-28T20:38:00+07:00
+title: "Real-Life Example"
+group: "Java"
 sorts: 19
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Practical uses of arrays in Java, such as finding averages and minimum or maximum values
+description: "Practical uses of arrays in Java, such as finding averages and minimum or maximum values"
 ---
 
 ## General
