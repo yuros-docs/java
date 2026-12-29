@@ -83,5 +83,4 @@ System.out.println(myCat.getAge());
 
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
 - W3Schools. (n.d). Java Encapsulation. Retrieved December 29,2026, from https://www.w3schools.com/java/java_encapsulation.asp 
