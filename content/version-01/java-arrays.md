@@ -238,8 +238,9 @@ System.out.println(warna[1]); // Biru
 
 ## Compability
 
----
-none.
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 
