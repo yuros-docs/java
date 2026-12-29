@@ -290,7 +290,10 @@ Kombinasi array, perulangan, dan percabangan dapat dipakai untuk mengolah sekump
 ---
 
 ## Compability
-None.
+
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 
