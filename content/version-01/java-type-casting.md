@@ -1,11 +1,15 @@
+- - -
+### date  : 26-12-27
 ### Title : Java Type Casting
 ### group : Java
 ### Sorts : 1
 ### Terms : Java, Type Casting
 ### Owner : Naura Poppy Kirana
 ### Description : Dokumentasi mengenain konversi tipe data (Type Casting) dan operator dalam java, meliputi Arithmetic,Assignment, Comparison, Logical, dan Operator Precedence
+- - -
 
 # JAVA TYPE CASTING
+## General
 ### Definisi
 Type Casting adalah proses mengubah suatu tipe data ke tipe data lainnya. Contohnya, mengubah tipe data int menjadi double.
 Dalam bahasa Java, terdapat dua jenis Type Casting, yaitu:
@@ -39,6 +43,7 @@ Output :
 
 variabel myInt memiliki tipe data int dengan nilai 9. Kemudian, nilai tersebut dimasukkan ke dalam variabel myDouble yang menggunakan tipe data double.
 Java akan mengubah nilai tersebut secara otomatis dari 9 menjadi 9.0.
+## example
 ### Contoh Tambahan 1. Mengubah Umur Menjadi Tipe Data Double
 Java
 
@@ -144,7 +149,7 @@ Untuk menghitung persentasenya, variabel userScore diubah terlebih dahulu dari t
 Setelah itu, Java menghitung nilai persentase dengan membagi nilai pemain dengan nilai maksimal, kemudian mengalikannya dengan 100.
 
 Hasil akhirnya adalah 84.6%.
-### Attribute
+## Attribute
 Beberapa elemen penting dalam Java Type Casting:
 
 Type Casting: Proses mengubah suatu tipe data menjadi tipe data lainnya.
@@ -181,3 +186,63 @@ Nilai 3: 90
 Rata-rata nilai: 85.0
 
 Pada contoh ini, saya menghitung rata-rata dari tiga nilai siswa. Semua nilai awalnya menggunakan tipe data int. Kemudian, hasil penjumlahan diubah menjadi double sebelum dibagi 3. Tujuannya agar hasil perhitungan dapat menampilkan angka desimal jika diperlukan.
+
+## Security and Privacy
+
+Dalam penggunaan Type Casting, ada beberapa hal yang perlu diperhatikan agar proses konversi tidak menyebabkan kesalahan atau perubahan nilai yang tidak diinginkan.
+
+Kehilangan Data: Narrowing Casting dapat menghilangkan sebagian informasi, misalnya angka desimal ketika double diubah menjadi int.
+
+Overflow: Konversi ke tipe data yang memiliki rentang nilai lebih kecil dapat menyebabkan hasil yang tidak sesuai jika nilai awal terlalu besar atau terlalu kecil.
+
+Ketelitian Angka: Penggunaan tipe data float dapat mengurangi ketelitian angka dibandingkan double.
+
+Pemeriksaan Nilai: Pastikan nilai yang akan dikonversi sesuai dengan rentang tipe data tujuan agar hasil program tetap akurat.
+
+## Technical Summary
+
+Java Type Casting merupakan proses konversi tipe data yang memiliki dua jenis utama:
+
+Widening Casting: Mengubah tipe data yang lebih kecil menjadi tipe data yang lebih besar secara otomatis.
+
+Narrowing Casting: Mengubah tipe data yang lebih besar menjadi tipe data yang lebih kecil secara manual menggunakan tanda kurung.
+
+Widening Casting umumnya dapat dilakukan tanpa kehilangan informasi nilai. Sementara itu, Narrowing Casting berpotensi menyebabkan hilangnya sebagian informasi, seperti angka desimal.
+
+## Spesifications
+Beberapa ketentuan teknis dalam Java Type Casting:
+
+Type Casting digunakan untuk mengubah tipe data menjadi tipe data lainnya.
+
+Widening Casting dilakukan secara otomatis oleh Java.
+
+Narrowing Casting dilakukan secara manual dengan menuliskan tipe data tujuan di dalam tanda kurung.
+
+Penulisan tipe data tujuan menggunakan format seperti (int), (double), atau (float).
+
+Konversi double menjadi int akan menghilangkan angka di belakang koma, bukan membulatkannya.
+
+Setiap tipe data memiliki rentang nilai dan tingkat ketelitian yang berbeda.
+
+## Compatibility
+
+Java Type Casting merupakan fitur bawaan bahasa pemrograman Java sehingga dapat digunakan pada lingkungan yang mendukung Java.
+
+Kompatibilitasnya meliputi:
+
+Java Compiler: Mendukung proses kompilasi kode yang menggunakan Type Casting.
+
+Java Runtime Environment (JRE): Mendukung eksekusi program Java yang menggunakan Type Casting.
+
+Primitive Data Types: Dapat digunakan pada tipe data primitif seperti byte, short, char, int, long, float, dan double.
+
+Java IDE: Dapat digunakan pada berbagai IDE Java, seperti NetBeans, IntelliJ IDEA, dan Eclipse.
+
+Java Development Kit (JDK): Mendukung penulisan, kompilasi, dan pengembangan program Java yang menggunakan Type Casting.
+
+## Reference
+W3Schools - Java Type Casting
+
+Oracle - Java Language Basics
+
+Oracle - Primitive Data Types
