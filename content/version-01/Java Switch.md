@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25T19:36:00+0700
+date: 2026-12-24T09:00:00+0700
 title: Java Switch
 group: Java
 sorts: 15
