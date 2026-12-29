@@ -99,7 +99,9 @@ Tidak thread-safe, dan data sensitif tetap harus dilindungi.
 Tambah dan cari O(log n).
 
 ## Specifications
-Paket java.util.
+- Package: java.util
+- Jenis: Class
+- Implements: Set
 
 ## Compatibility
 | Teknologi | Status |
@@ -108,4 +110,4 @@ Paket java.util.
 | Android | Didukung |
 
 ## Reference
-https://www.w3schools.com/java/java_treeset.asp
+W3School. (n.d.). *Java TreeSet*. https://www.w3schools.com/java/java_treeset.asp
