@@ -229,8 +229,10 @@ Perulangan `for` memberikan akses ke indeks dan nilai, sedangkan `for-each` hany
 ---
 
 ## Compability
----
-None.
+
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 
