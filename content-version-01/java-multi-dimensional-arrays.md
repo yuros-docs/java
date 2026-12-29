@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: Java Multi-Dimensional Arrays
-group: Java
+date: 2026-12-28T20:38:00+07:00
+title: "Java Multi-Dimensional Arrays"
+group: "Java"
 sorts: 19
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Working with arrays of arrays in Java, including access, modification and loops
+description: "Arrays in Java including access, modification and loops"
 ---
 
 ## General
