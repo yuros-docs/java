@@ -185,7 +185,7 @@ Pernyataan `switch` memilih blok kode yang akan dijalankan berdasarkan nilai `ex
 ## Spesifications
 Pernyataan `switch` terdiri dari `expression`, `case`, `break`, dan `default`. Nilai `expression` dibandingkan dengan setiap `case`, lalu blok kode yang sesuai dijalankan. Pada seluruh contoh, nilai yang diperiksa bertipe `int`.
 
-## Compatibility
+## Compability
 | Platform | Mendukung `switch` | Keterangan |
 |---|---|---|
 | Desktop | Ya | Aplikasi desktop berbasis Java |
