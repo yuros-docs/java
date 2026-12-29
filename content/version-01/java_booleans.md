@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "Java Booleans"
 group: "Java"
 sorts: 13
-terms: "programing"
+terms: "programming"
 owner: Wafa Azizah
 description: "Penjelasan tipe data boolean dan contoh penerapannya di Java"
 ---
