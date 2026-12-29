@@ -28,7 +28,7 @@ Untuk kelas , dapat menggunakan:
  
 ## Example 
 
-###  [Snipet 1 : Public]
+###  Snipet 1 : Kode Public
 ```
 public class Main {
 public String fname = "John";
@@ -38,7 +38,7 @@ public int age = 24;
 }
 ```
 
-###  [Snipet 2 : Private]
+### Code Snipet 2 : Kode Private
 
 ```
 public class Main {
@@ -56,7 +56,7 @@ public class Main {
 }
 ```
 
-###  [Snipet 3 : Default]
+###  Code Snipet 3 : Kode Default
 ```
 class Person {
   String fname = "John";
@@ -73,7 +73,7 @@ class Person {
 }
 ```
 
-###  [Snipet 4 : Protected]
+###  Code Snipet 4 : Kode Protected
 ```
 Class Person {
   protected String fname = "John";
@@ -92,7 +92,7 @@ class Student extends Person {
   }
 }
 ```
-###  [Snipet 5 : Non Modifier,Abstract]
+###  Code Snipet 5 : Kode Non Modifier,Abstract
 ```
 // abstract class
 abstract class Main {
@@ -122,7 +122,6 @@ class Student extends Main {
 | JSON-B V1.0| Didukung  | Modifiers Java seperti field "public" didukung/sudah dipetakan sejak versi tersebut |
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
 - W3Schools. (n.d.). Java Modifiers. Retrieved December 29,2026, from https://www.w3schools.com/java/java_modifiers.asp
 - W3Schools. (n.d.). Java Non-Modifiers. Retrieved December 29,2026, from https://www.w3schools.com/java/java_non_modifiers.asp
 
