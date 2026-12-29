@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T20:30:00+07:00
 title: "Java: List"
 group: "Java"
 sorts: 69
@@ -203,7 +203,7 @@ List merupakan interface dalam Java Collections Framework yang digunakan untuk m
 
 List memiliki beberapa method, seperti `add()`, `get()`, `set()`, `remove()`, dan `size()`.
 
-## Specifications
+## Spesifications
 
 - Bahasa pemrograman: Java.
 - Framework: Java Collections Framework.
@@ -212,7 +212,7 @@ List memiliki beberapa method, seperti `add()`, `get()`, `set()`, `remove()`, da
 - Urutan data: Sesuai urutan saat dimasukkan.
 - Implementasi: ArrayList dan LinkedList.
 
-## Compatibility
+## Compability
 
 List dapat digunakan bersama class yang mengimplementasikannya.
 
