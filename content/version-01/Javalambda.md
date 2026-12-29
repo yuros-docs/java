@@ -161,7 +161,9 @@ Ekspresi Lambda dipakai dengan antarmuka fungsional yang hanya mempunyai satu me
 Java Lambda memiliki aturan penulisan menggunakan tanda panah (->) dan harus diterapkan pada functional interface yang memiliki satu abstract method. Tipe data parameter boleh ditulis atau dikenali secara otomatis oleh Java.
 
 ## Compability
-Ekspresi Lambda mulai tersedia pada Java 8. Fitur tersebut juga dapat digunakan di versi Java yang lebih baru.
+| Teknologi | Kompatibilitas |
+|---|---|
+| Java 8 | Mulai mendukung Lambda Expression. |
 
 ##  Reference
 - W3Schools. (n.d.). *Java lambda expressions*. https://www.w3schools.com/java/java_lambda.asp
