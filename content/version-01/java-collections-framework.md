@@ -3,7 +3,7 @@ date: 2026-12-29
 title: "Java Collections Framework"
 group: "Java Programming"
 sorts: 124
-terms: "programing"
+terms: "programming"
 owner: Dimas Adikara Syamsuddin
 description: "Penjelasan dan contoh dari Java Collections Framework."
 ---
