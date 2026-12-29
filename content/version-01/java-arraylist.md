@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-28T10:00:00+07:00
 title: "Java: ArrayList"
 group: "Java"
 sorts: 70
@@ -308,7 +308,7 @@ ArrayList belum dilengkapi enkripsi data. Apabila digunakan untuk menampung data
 
 ArrayList adalah class bawaan Java Collections Framework yang dipakai untuk menyimpan banyak data dengan ukuran yang bisa berubah-ubah.
 
-## Specifications
+## Spesifications
 
 - Bahasa pemrograman: Java.
 - Framework: Java Collections Framework.
@@ -321,7 +321,7 @@ ArrayList adalah class bawaan Java Collections Framework yang dipakai untuk meny
 - Pengurutan: Collections.sort().
 - Kata kunci var: Tersedia sejak Java 10.
 
-## Compatibility
+## Compability
 
 ArrayList dapat digunakan bersama beberapa komponen Java berikut:
 
