@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-26 18:30:00 +0700
 title: "Java Object-Oriented Programming (OOP)"
 group: "Java"
-sorts: 1
+sorts: 26
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Mengenal konsep dasar pemrograman berorientasi objek pada Java."
@@ -214,11 +214,35 @@ Dalam OOP, konsep encapsulation dapat membantu menjaga data agar tidak bisa diak
 
 OOP merupakan konsep pemrograman yang menggunakan class dan object. Konsep seperti encapsulation, inheritance, polymorphism, dan abstraction membantu membuat kode lebih terstruktur serta mudah dikembangkan.
 
+## Specification
+
+| Aspek | Keterangan |
+| --- | --- |
+| Teknologi | Java |
+| Konsep | Object-Oriented Programming (OOP) |
+| Fungsi | Mengatur program menggunakan class dan object agar kode lebih terstruktur. |
+| Konsep utama | Encapsulation, Inheritance, Polymorphism, dan Abstraction. |
+| Encapsulation | Membatasi akses langsung terhadap data menggunakan access modifier. |
+| Inheritance | Memungkinkan class mewarisi atribut dan method dari class lain. |
+| Polymorphism | Memungkinkan method memiliki perilaku berbeda sesuai object yang menggunakannya. |
+| Abstraction | Menampilkan bagian penting dan menyembunyikan detail proses tertentu. |
+| Composition | Menggabungkan object dari class lain sebagai bagian dari suatu class. |
+| Kata kunci terkait | `class`, `new`, `private`, `extends`, dan `abstract`. |
+
 ## Compability
+Konsep OOP merupakan bagian dari Java dan dapat digunakan bersama fitur Java lainnya. Penerapannya juga dapat ditemukan dalam pengembangan berbagai jenis aplikasi berbasis Java.
 
-Konsep OOP merupakan bagian dari Java dan dapat digunakan bersama berbagai library maupun framework Java. Konsep ini juga dapat diterapkan dalam pengembangan aplikasi desktop, web, maupun Android yang menggunakan Java.
-
+| Fitur atau Teknologi | Hubungan dengan OOP |
+| --- | --- |
+| Class | Menjadi rancangan untuk membuat object dalam OOP. |
+| Object | Menjadi bagian utama yang menyimpan data dan memiliki perilaku. |
+| Attribute | Digunakan untuk menyimpan data atau informasi pada object. |
+| Method | Menentukan tindakan atau perilaku yang dapat dilakukan object. |
+| Constructor | Digunakan untuk memberikan nilai awal ketika object dibuat. |
+| Java Library | Menyediakan kumpulan class dan fungsi yang dapat digunakan dalam program Java. |
+| Java Framework | Membantu pengembangan aplikasi dengan memanfaatkan konsep OOP. |
+| Aplikasi Desktop, Web, dan Android | Dapat dikembangkan menggunakan Java dengan menerapkan konsep OOP. |
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/java/java_oop.asp
 
