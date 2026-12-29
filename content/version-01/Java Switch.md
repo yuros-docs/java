@@ -189,4 +189,4 @@ Pernyataan `switch` terdiri dari `expression`, `case`, `break`, dan `default`. N
 Pernyataan `switch` pada materi ini merupakan bagian dari bahasa Java, sehingga dapat digunakan dalam pengembangan aplikasi desktop, server, maupun Android yang menggunakan Java.
 
 ## Reference
-W3Schools. (n.d.). *Java switch*. Retrieved December 28, 2026, from https://www.w3schools.com/java/java_switch.asp
+W3Schools. (n.d.). *Java switch*. Retrieved December 25, 2026, from https://www.w3schools.com/java/java_switch.asp
