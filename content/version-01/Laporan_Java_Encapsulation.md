@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: Java Encapsulation 
 group: Java
 sorts: 34
@@ -28,41 +28,46 @@ Mengapa Enkapsulasi?
 
 ## Example
 
-###  code snipet 1
-Kode untuk Getter :
-
+###  [Snipet 1 : Kode untuk Getter]
+```
 public String getName() {
     return name;
   }
+  ```
   
-###  code snipet 2
-Kode untuk Setter
+###  [Snipet 2 : Kode untuk Setter]
+
+```
   public void setName(String newName) {
     this.name = newName;
   }
-}
+```
 
-###  code snipet 3
-Mengakses nama yang ada di bagian private dengan metode getName dan setName :
-public class Main {
+###  [Snipet 3 : Mengakses nama yang ada di bagian private dengan metode getName dan setName :
+```
+public class Main {]
+
   public static void main(String[] args) {
     Person myObj = new Person();
     myObj.setName("John");
     System.out.println(myObj.getName());
   }
+  ```
   
-###  code snipet 4
-Contoh Kode Penggunaan Set namun angkanya tidak valid (baris ketiga):
+###  [Snipet 4 : Penggunaan Set namun angkanya tidak valid]
+```
 Dog myDog = new Dog();
 myDog.setAge(4);
 myDog.setAge(-3); (umur nya tetap 4,karena -3 bukan angka valid)
 System.out.println(myDog.getAge());
+```
 
-###  code snipet 5
-Contoh Penggunaan Set namun angkanya valid
+###  [Snipet 5 : Penggunaan Set namun angkanya valid]
+```
 myCat.setAge(4);
 myCat.setAge(5); (umur nya 5 ,karena 5 angka valid)
 System.out.println(myCat.getAge());
+```
 
 ## Security and Privacy
 
@@ -72,6 +77,11 @@ System.out.println(myCat.getAge());
 
 ## Compability
 
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+| Kotlin 1.6+ (JVM)| Didukung  | Enkapsulasi didukung sejak versi tersebut |
+
+
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
-- W3Schools Java Encapsulation : https://www.w3schools.com/java/java_encapsulation.asp 
+- W3Schools. (n.d). Java Encapsulation. Retrieved December 29,2026, from https://www.w3schools.com/java/java_encapsulation.asp 
