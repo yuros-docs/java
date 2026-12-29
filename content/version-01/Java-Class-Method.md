@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-25 15:15:00 +0700
 title: "Java Class Methods"
 group: "Java"
-sorts: 4
+sorts: 29
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Memahami method, parameter, return, dan cara memanggil method pada Java."
@@ -167,12 +167,37 @@ Method dapat digunakan untuk mengatur bagaimana data dalam class dibaca atau diu
 
 Method merupakan bagian dari class yang berisi perintah untuk menjalankan tugas tertentu. Method dapat menggunakan parameter untuk menerima data dan `return` untuk mengembalikan hasil. Method juga bisa dibuat dengan kata kunci `static`
 
-## Compability
+## Specification
 
-Method merupakan bagian dasar dari Java dan dapat digunakan bersama atribut, object, constructor, serta konsep OOP lainnya. Method juga dapat digunakan dalam berbagai jenis aplikasi yang dikembangkan menggunakan Java.
+| Aspek | Keterangan |
+| --- | --- |
+| Teknologi | Java |
+| Konsep | Method |
+| Fungsi | Mengelompokkan perintah untuk menjalankan tugas tertentu. |
+| Deklarasi method | Menggunakan nama method, tipe data, parameter, dan isi method. |
+| Tipe method | Method dengan nilai kembalian dan method tanpa nilai kembalian (`void`). |
+| Parameter | Digunakan untuk menerima data yang dikirim saat method dipanggil. |
+| Return | Mengembalikan hasil dari method kepada pemanggil. |
+| Static method | Method yang dapat dipanggil melalui nama class tanpa membuat object. |
+| Non-static method | Method yang dipanggil melalui object dari class. |
+| Access modifier | Mengatur tingkat akses method, seperti `public` dan `private`. |
+
+## Compatibility
+
+Method pada Java dapat digunakan bersama berbagai fitur dan konsep Java lainnya. Method juga dapat diterapkan dalam berbagai jenis aplikasi berbasis Java.
+
+| Fitur Java | Hubungan dengan Method |
+| --- | --- |
+| Class | Method ditulis di dalam class sebagai bagian dari perilaku class. |
+| Object | Object dapat digunakan untuk memanggil method non-static. |
+| Parameter | Memungkinkan method menerima data dari pemanggil. |
+| Return | Digunakan untuk mengembalikan hasil dari method. |
+| Static | Memungkinkan method dipanggil melalui nama class tanpa membuat object. |
+| Access Modifier | Mengatur hak akses terhadap method. |
+| Main Method | Menjadi titik awal program Java dan dapat digunakan untuk memanggil method lain. |
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/java/java_class_methods.asp
 
 
