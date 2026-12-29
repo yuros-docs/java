@@ -39,13 +39,17 @@ Beberapa karakteristik ArrayList:
 ```java
 import java.util.ArrayList;
 
-ArrayList<String> buah = new ArrayList<String>();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<String> buah = new ArrayList<String>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add("Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add("Mangga");
 
-System.out.println(buah);
+        System.out.println(buah);
+    }
+}
 ```
 
 **Output:**
@@ -61,13 +65,17 @@ Method `add()` digunakan untuk menambahkan elemen di akhir ArrayList.
 ```java
 import java.util.ArrayList;
 
-ArrayList<String> buah = new ArrayList<String>();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<String> buah = new ArrayList<String>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add(0, "Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add(0, "Mangga");
 
-System.out.println(buah);
+        System.out.println(buah);
+    }
+}
 ```
 
 **Output:**
@@ -83,24 +91,28 @@ Elemen dapat disisipkan pada posisi tertentu dengan menuliskan indeksnya.
 ```java
 import java.util.ArrayList;
 
-ArrayList<String> buah = new ArrayList<String>();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<String> buah = new ArrayList<String>();
 
-buah.add("Apel");
-buah.add("Jeruk");
-buah.add("Mangga");
+        buah.add("Apel");
+        buah.add("Jeruk");
+        buah.add("Mangga");
 
-System.out.println("Elemen pertama: " + buah.get(0));
+        System.out.println("Elemen pertama: " + buah.get(0));
 
-buah.set(0, "Pisang");
-System.out.println("Setelah set   : " + buah);
+        buah.set(0, "Pisang");
+        System.out.println("Setelah set   : " + buah);
 
-buah.remove(0);
-System.out.println("Setelah remove: " + buah);
+        buah.remove(0);
+        System.out.println("Setelah remove: " + buah);
 
-System.out.println("Jumlah        : " + buah.size());
+        System.out.println("Jumlah        : " + buah.size());
 
-buah.clear();
-System.out.println("Setelah clear : " + buah);
+        buah.clear();
+        System.out.println("Setelah clear : " + buah);
+    }
+}
 ```
 
 **Output:**
@@ -118,14 +130,18 @@ Setelah clear : []
 ```java
 import java.util.ArrayList;
 
-ArrayList<String> hari = new ArrayList<String>();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<String> hari = new ArrayList<String>();
 
-hari.add("Senin");
-hari.add("Selasa");
-hari.add("Rabu");
+        hari.add("Senin");
+        hari.add("Selasa");
+        hari.add("Rabu");
 
-for (String h : hari) {
-    System.out.println(h);
+        for (String h : hari) {
+            System.out.println(h);
+        }
+    }
 }
 ```
 
@@ -144,19 +160,23 @@ Perulangan `for-each` digunakan untuk menampilkan seluruh elemen tanpa perlu men
 ```java
 import java.util.ArrayList;
 
-ArrayList<Integer> nilai = new ArrayList<Integer>();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> nilai = new ArrayList<Integer>();
 
-nilai.add(80);
-nilai.add(75);
-nilai.add(90);
+        nilai.add(80);
+        nilai.add(75);
+        nilai.add(90);
 
-int total = 0;
+        int total = 0;
 
-for (int n : nilai) {
-    total += n;
+        for (int n : nilai) {
+            total += n;
+        }
+
+        System.out.println("Total nilai: " + total);
+    }
 }
-
-System.out.println("Total nilai: " + total);
 ```
 
 **Output:**
@@ -180,15 +200,19 @@ ArrayList menggunakan wrapper class untuk menyimpan tipe data primitif.
 import java.util.ArrayList;
 import java.util.Collections;
 
-ArrayList<String> nama = new ArrayList<String>();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<String> nama = new ArrayList<String>();
 
-nama.add("Dewi");
-nama.add("Andi");
-nama.add("Citra");
+        nama.add("Dewi");
+        nama.add("Andi");
+        nama.add("Citra");
 
-Collections.sort(nama);
+        Collections.sort(nama);
 
-System.out.println(nama);
+        System.out.println(nama);
+    }
+}
 ```
 
 **Output:**
@@ -278,7 +302,11 @@ Jumlah     : 3
 
 ## Security and Privacy
 
+ArrayList belum dilengkapi enkripsi data. Apabila digunakan untuk menampung data sensitif, pastikan ada lapisan keamanan tambahan agar data tetap aman dari akses maupun perubahan yang tidak sah.
+
 ## Technical Summary
+
+ArrayList adalah class bawaan Java Collections Framework yang dipakai untuk menyimpan banyak data dengan ukuran yang bisa berubah-ubah.
 
 ## Specifications
 
@@ -311,4 +339,3 @@ ArrayList dapat digunakan bersama beberapa komponen Java berikut:
 ## Reference
 
 W3Schools. (n.d.). *Java ArrayList*. https://www.w3schools.com/java/java_arraylist.asp
-
