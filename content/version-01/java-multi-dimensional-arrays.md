@@ -254,4 +254,4 @@ none.
 
 ## Reference
 
-Java multidimensional arrays. (nd). Array multidimensi Java . Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_multi.asp
+W3Schools. (t.t.). Java multidimensional arrays. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_multi.asp
