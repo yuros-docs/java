@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Class tanpa nama yang dibuat dan langsung dipakai"
 ---
 
 ## General
@@ -105,8 +105,7 @@ public class Main {
 ```
 
 ## Security and Privacy
-
-tidak ada
+Serialisasi anonymous class tidak disarankan.
 
 ## Technical Summary
 Class ini tidak bisa punya constructor karena tidak bernama.
@@ -117,7 +116,11 @@ Diatur dalam Java Language Spesification SE 25, bagian 15.9.5.
 
 ## Compability
 
-tidak ada
+| Teknologi | Keterangan |
+|-----------|------------|
+| Class biasa | Bisa di-extends, kecuali class `final` |
+| Interface | Satu interface per anonymous class |
+| Lambda (Java 8+) | Bisa menggantikan jika interface hanya punya satu method abstrak |
 
 ## Reference
 
