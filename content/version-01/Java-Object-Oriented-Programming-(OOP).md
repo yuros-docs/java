@@ -214,7 +214,7 @@ Dalam OOP, konsep encapsulation dapat membantu menjaga data agar tidak bisa diak
 
 OOP merupakan konsep pemrograman yang menggunakan class dan object. Konsep seperti encapsulation, inheritance, polymorphism, dan abstraction membantu membuat kode lebih terstruktur serta mudah dikembangkan.
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
