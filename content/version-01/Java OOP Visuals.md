@@ -1,9 +1,9 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-28T09:00:00 +0700
 title: Java OOP Visuals
 group: Java
-sort: 1
-terms: Progamming
+sorts: 43
+terms: Programming
 owner: Arleska Nur Aprily
 description: Empat konsep utama OOP pada Java dengan gambar sederhana dan contoh.
 ---
@@ -133,14 +133,14 @@ class Persegi extends Bentuk {
 ## Technical Summary
 Class adalah cetakan, sedangkan objekct adalah hasil cetakannya. Pada polymorphism, Java menentukan metode yang dijalankan berdasarkan jenis objek saat program berjalan. Kelas `abstract` tidak dapat dibuat objeknya secara langsung.
 
-## Specifications
+## Spesifications
 | Aspek | Keterangan | 
 |---|---|
 | Bahasa | Java |
 | Paradigma | Beroientasi objek |
 | Pewarisan kelas | Satu kelas induk, boleh banyak *interface* |
 
-## Compatibility
+## Compability
 
 | Bahasa | Class dan inheritance | Catatan | 
 |---|---|---|
