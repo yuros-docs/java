@@ -181,7 +181,7 @@ Pernyataan `break` menghentikan perulangan, sedangkan `continue` melewati satu p
 ## Spesifications
 Pernyataan `break` dan `continue` ditulis di dalam perulangan, pada materi ini di dalam kondisi `if`.
 
- ## Compatibility
+ ## Compability
 | Platform | Mendukung `break` dan `continue` | Keterangan |
 |---|---|---|
 | Desktop | Ya | Aplikasi desktop berbasis Java |
