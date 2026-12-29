@@ -229,8 +229,9 @@ Perulangan `for` memberikan akses ke indeks dan nilai, sedangkan `for-each` hany
 ---
 
 ## Compability
+---
 None.
 
 ## Reference
 
-Java loop through an array. (nd). Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_loop.asp
+Java loop through an array. (t.t.). Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_loop.asp
