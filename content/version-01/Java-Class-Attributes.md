@@ -1,5 +1,5 @@
 ---
-date: 26-12-25 21:00:00 +0700
+date: 2026-12-23T09:00:00+07:00
 title: "Java Class Attributes"
 group: "Java"
 sorts: 28
@@ -187,7 +187,7 @@ Class dan object tidak secara langsung berkaitan dengan keamanan data. Namun, pe
 
 Class digunakan sebagai rancangan untuk membuat object. Object merupakan hasil dari class yang memiliki atribut dan method. Dari satu class, program dapat membuat beberapa object dengan nilai yang berbeda.
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
