@@ -63,8 +63,7 @@ public class Main {
     }
 }
 ```
-
-Contoh tersebut menunjukkan bahwa List merupakan interface, sedangkan ArrayList adalah class yang digunakan untuk membuat objek.
+List merupakan interface, sedangkan ArrayList adalah class yang digunakan untuk membuat objek.
 
 ### Code Snippet 2: Mengambil Elemen List
 
