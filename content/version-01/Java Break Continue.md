@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 21:09:00 +0700
+date: 2026-12-25T21:09:00+0700
 title: Java Break/Continue Statement
 group: Java
 sorts: 18
@@ -181,8 +181,12 @@ Pernyataan `break` menghentikan perulangan, sedangkan `continue` melewati satu p
 ## Spesifications
 Pernyataan `break` dan `continue` ditulis di dalam perulangan, pada materi ini di dalam kondisi `if`.
 
-## Compability
-Pernyataan `break` dan `continue` pada materi ini merupakan bagian dari bahasa Java, sehingga dapat digunakan dalam pengembangan aplikasi desktop, server, maupun Android yang menggunakan Java.
+ ## Compatibility
+| Platform | Mendukung `break` dan `continue` | Keterangan |
+|---|---|---|
+| Desktop | Ya | Aplikasi desktop berbasis Java |
+| Server | Ya | Aplikasi server berbasis Java |
+| Android | Ya | Aplikasi Android yang menggunakan Java |
 
 ## Reference
 W3Schools. (n.d.). *Java break and continue*. Retrieved December 25, 2026, from https://www.w3schools.com/java/java_break.asp
