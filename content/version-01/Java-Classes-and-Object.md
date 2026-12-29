@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-25 17:00:00 +0700
 title: "Java Classes and Objects"
 group: "Java"
-sorts: 2
+sorts: 27
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Memahami class, object, dan cara membuat serta menggunakannya pada Java."
@@ -179,12 +179,36 @@ Atribut dapat menyimpan berbagai informasi, termasuk data pengguna. Jika atribut
 
 Atribut merupakan variabel yang terdapat di dalam class dan digunakan untuk menyimpan data object. Atribut dapat menggunakan berbagai tipe data, seperti `String`, `int`, `double`, dan `boolean`.
 
+## Specification
+
+| Aspek | Keterangan |
+| --- | --- |
+| Teknologi | Java |
+| Konsep | Class dan Object |
+| Fungsi Class | Menjadi cetakan atau rancangan untuk membuat object. |
+| Fungsi Object | Menjadi hasil nyata dari class yang dibuat saat program berjalan. |
+| Kata kunci Class | `class` |
+| Kata kunci Object | `new` |
+| Atribut | Menyimpan data atau informasi yang dimiliki object. |
+| Method | Menentukan tindakan atau fungsi yang dapat dilakukan object. |
+| Constructor | Memberikan nilai awal ketika object dibuat. |
+| Access Modifier | Mengatur hak akses terhadap class, atribut, dan method. |
+
 ## Compability
 
-Atribut dapat digunakan bersama seluruh fitur OOP pada Java, seperti constructor, method, dan inheritance. Atribut juga dapat diterapkan dalam berbagai aplikasi yang dikembangkan menggunakan Java.
+Class dan object merupakan bagian dari konsep OOP (*Object-Oriented Programming*) pada Java. Keduanya dapat digunakan bersama fitur Java lainnya untuk membuat program yang lebih terstruktur.
+
+| Fitur Java | Hubungan dengan Class dan Object |
+| --- | --- |
+| Attribute | Digunakan untuk menyimpan data atau karakteristik yang dimiliki object. |
+| Method | Digunakan untuk menentukan tindakan yang dapat dilakukan oleh object. |
+| Constructor | Digunakan untuk memberikan nilai awal saat object dibuat. |
+| Inheritance | Memungkinkan suatu class mewarisi atribut dan method dari class lain. |
+| Access Modifier | Mengatur hak akses terhadap class, atribut, dan method. |
+| Main Method | Digunakan sebagai titik awal program untuk membuat dan menggunakan object. |
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/java/java_classes.asp
 
 
