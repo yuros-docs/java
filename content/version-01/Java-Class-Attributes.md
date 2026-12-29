@@ -1,8 +1,8 @@
 ---
-date: 26-12-27
+date: 26-12-25 21:00:00 +0700
 title: "Java Class Attributes"
 group: "Java"
-sorts: 3
+sorts: 28
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Memahami atribut atau fields pada class Java."
@@ -187,12 +187,37 @@ Class dan object tidak secara langsung berkaitan dengan keamanan data. Namun, pe
 
 Class digunakan sebagai rancangan untuk membuat object. Object merupakan hasil dari class yang memiliki atribut dan method. Dari satu class, program dapat membuat beberapa object dengan nilai yang berbeda.
 
+## Specification
+
+| Aspek | Keterangan |
+| --- | --- |
+| Teknologi | Java |
+| Konsep | Class Attributes atau Fields |
+| Fungsi | Menyimpan data atau informasi yang dimiliki oleh suatu class dan object. |
+| Letak atribut | Dideklarasikan di dalam class. |
+| Tipe data | `String`, `int`, `double`, dan `boolean`. |
+| Access Modifier | `public` dan `private` untuk mengatur hak akses atribut. |
+| Kata kunci `final` | Membuat nilai atribut tidak dapat ditetapkan ulang setelah diinisialisasi. |
+| Pengaksesan atribut | Dapat dilakukan melalui object menggunakan tanda titik (`.`), sesuai aturan akses. |
+| Nilai atribut | Setiap object umumnya memiliki nilai atribut masing-masing. |
+
 ## Compability
 
-Class dan object merupakan fitur dasar Java sehingga dapat digunakan pada berbagai jenis aplikasi berbasis Java. Keduanya juga dapat digunakan bersama konsep OOP lainnya, seperti inheritance, encapsulation, dan polymorphism.
+Atribut merupakan bagian dari class pada Java dan dapat digunakan bersama berbagai fitur lain dalam konsep OOP. Atribut membantu object menyimpan informasi yang dibutuhkan oleh program.
+
+| Fitur Java | Hubungan dengan Class Attributes |
+| --- | --- |
+| Class | Menjadi tempat untuk mendeklarasikan atribut. |
+| Object | Memiliki nilai atribut yang dapat berbeda dari object lainnya. |
+| Data Type | Menentukan jenis data yang dapat disimpan oleh atribut, seperti `String`, `int`, `double`, dan `boolean`. |
+| Method | Dapat digunakan untuk membaca atau mengubah nilai atribut. |
+| Constructor | Dapat memberikan nilai awal pada atribut ketika object dibuat. |
+| Access Modifier | Mengatur apakah atribut dapat diakses dari luar class. |
+| `final` | Membatasi perubahan nilai atribut setelah diberikan nilai awal. |
+| Encapsulation | Membantu melindungi atribut dengan membatasi akses langsung terhadap data. |
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, https://www.w3schools.com/java/java_class_attributes.asp
 
 
