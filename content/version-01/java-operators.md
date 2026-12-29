@@ -1,11 +1,15 @@
-### tittle : Java Operators
+- - -
+### date   : 26-12-27
+### title : Java Operators
 ### group  : Java
 ### sorts  : 2
 ### terms  : programming
 ### owner  : Naura Poppy Kirana
 ### description : Memahami proses konversi tipe data dan penggunaan operator dalam bahasa pemrograman Java
+- - -
 
 # JAVA OPERATORS
+### General
 ### Definisi
 Java Operators adalah simbol atau tanda yang digunakan untuk melakukan operasi pada variabel maupun nilai di dalam program Java.
 
@@ -230,7 +234,8 @@ Output :
 Setelah itu, satu orang keluar dari ruangan. Dengan menggunakan operator decrement, jumlah orang berkurang menjadi 2.
 
 Jadi, jumlah orang yang masih berada di dalam ruangan adalah 2 orang.
-### CONTOH JAVA ARITHMETIC OPERATORS
+
+## Example JAVA ARITHMETIC OPERATORS
 ### 1. Contoh Penjumlahan (Addition)
 Program ini digunakan untuk menjumlahkan dua bilangan menggunakan operator +.
 Java
@@ -372,7 +377,8 @@ System.out.println("Total savings: " + savings);
 
 Output :
 Total savings: 150
-### 5 contoh Assignment Operators
+
+## Example Assignment Operators
 ### 1. Memberikan Nilai (=)
 Digunakan untuk memberikan nilai ke dalam sebuah variabel.
 
@@ -481,7 +487,8 @@ false
 true
 
 Hasil pertama false karena panjang password hanya 5 karakter, belum mencapai batas minimal 8 karakter. Sedangkan hasil kedua true karena 5 memang kurang dari 8.
-### 5 contoh Comparison Operators
+
+### Example Comparison Operators
 ### 1. Equal to (==)
 Digunakan untuk memeriksa apakah dua nilai memiliki angka yang sama.
 
@@ -572,7 +579,8 @@ Not logged in: false
 - Regular user menghasilkan true karena pengguna sudah login dan bukan admin.
 - Has access menghasilkan true karena pengguna sudah login.
 - Not logged in menghasilkan false karena pengguna sudah login.
-### 5 Contoh Logical Operators
+
+### Example Logical Operators
 ### 1. Logical AND (&&)
 Digunakan untuk memeriksa dua kondisi. Hasilnya true jika kedua kondisi terpenuhi.
 
@@ -683,7 +691,8 @@ Output :
 - 10 - 2 + 5 = 8 + 5 = 13, karena dihitung dari kiri ke kanan.
 - 10 - (2 + 5) = 10 - 7 = 3, karena bagian di dalam tanda kurung dikerjakan terlebih dahulu.
 Tanda kurung selalu memiliki prioritas paling tinggi. Gunakan tanda kurung untuk mengatur bagian mana yang ingin dihitung terlebih dahulu.
-### 5 Contoh Java Operator Precedence
+
+## Example Java Operator Precedence
 ### 1. Perkalian Sebelum Penjumlahan
 Perkalian dikerjakan lebih dahulu daripada penjumlahan.
 
@@ -745,7 +754,8 @@ Di dalam main(), lakukan langkah-langkah berikut:
 3. Jumlahkan nilai itemPrice dan shippingCost, kemudian simpan hasilnya ke dalam variabel sum.
 4. Tampilkan hasil total biaya menggunakan System.out.println().
 Petunjuk: Gunakan operator penjumlahan (+) untuk menghitung total harga.
-### 5 Contoh Java Operators Code Challenge
+
+## Example Java Operators Code Challenge
 ### 1. Menghitung Total Harga Barang
 Program ini digunakan untuk menghitung jumlah uang yang harus dibayar ketika membeli barang, termasuk biaya pengirimannya.
 
@@ -846,3 +856,95 @@ Output :
 Total cost: 28000
 
 Variabel foodCost menyimpan harga makanan sebesar 20.000 dan drinkCost menyimpan harga minuman sebesar 8.000. Setelah kedua nilai dijumlahkan menggunakan operator +, hasilnya adalah 28.000. Jadi, total biaya yang perlu dibayar untuk makanan dan minuman tersebut adalah 28.000.
+
+## Attribute
+
+Java memiliki beberapa jenis operator yang digunakan untuk melakukan operasi berbeda. Berikut beberapa atribut atau jenis operator dalam Java:
+
+Arithmetic Operators: Digunakan untuk melakukan operasi matematika, seperti penjumlahan, pengurangan, perkalian, pembagian, dan mencari sisa hasil bagi.
+
+Assignment Operators: Digunakan untuk memberikan nilai atau mengubah nilai yang tersimpan dalam variabel.
+
+Comparison Operators: Digunakan untuk membandingkan dua nilai dan menghasilkan nilai Boolean, yaitu true atau false.
+
+Logical Operators: Digunakan untuk menggabungkan atau membalikkan kondisi dalam program.
+
+Operator Precedence: Aturan yang menentukan urutan pengerjaan operator ketika terdapat beberapa operator dalam satu ekspresi.
+
+## Security and Privacy
+Penggunaan operator dalam Java perlu diperhatikan agar tidak menimbulkan kesalahan perhitungan atau kondisi program yang tidak sesuai.
+
+Pembagian dengan Nol: Hindari pembagian bilangan integer dengan nol karena dapat menyebabkan ArithmeticException.
+
+Validasi Kondisi: Gunakan Comparison Operators dan Logical Operators dengan kondisi yang tepat agar keputusan program tidak salah.
+
+Keamanan Data: Jangan mengandalkan pemeriksaan kondisi di sisi program saja untuk melindungi data penting. Validasi data tetap diperlukan sebelum data diproses.
+
+Penggunaan Nilai: Perhatikan kemungkinan hasil perhitungan melebihi batas tipe data yang digunakan.
+
+Operator Increment dan Decrement: Pastikan perubahan nilai variabel sesuai kebutuhan agar tidak menyebabkan kesalahan pada penghitung atau perulangan.
+
+## Technical Summary
+
+Java Operators merupakan simbol yang digunakan untuk melakukan operasi pada nilai dan variabel. Jenis operator yang dibahas dalam materi ini meliputi:
+
+Arithmetic Operators: Untuk operasi matematika.
+
+Assignment Operators: Untuk memberikan atau mengubah nilai variabel.
+
+Comparison Operators: Untuk membandingkan dua nilai.
+
+Logical Operators: Untuk menggabungkan atau membalikkan kondisi.
+
+Operator Precedence: Untuk menentukan urutan pengerjaan operator.
+
+Operator membantu penulisan program menjadi lebih mudah, teratur, dan efisien.
+
+## Spesifications
+
+Beberapa ketentuan teknis Java Operators:
+
+Operator digunakan bersama nilai, variabel, atau ekspresi.
+
+Arithmetic Operators mencakup +, -, *, /, %, ++, dan --.
+
+Assignment Operators mencakup =, +=, -=, *=, /=, dan %= serta operator penugasan bitwise.
+
+Comparison Operators menghasilkan nilai Boolean, yaitu true atau false.
+
+Logical Operators mencakup &&, ||, dan !.
+
+Operator Precedence menentukan urutan pengerjaan operasi dalam sebuah ekspresi.
+
+Tanda kurung () dapat digunakan untuk menentukan operasi yang harus dikerjakan terlebih dahulu.
+
+## Compatibility
+
+Java Operators merupakan fitur bawaan bahasa pemrograman Java sehingga dapat digunakan pada lingkungan yang mendukung Java.
+
+Kompatibilitasnya meliputi:
+
+Java Compiler: Memproses penggunaan operator saat kode Java dikompilasi.
+
+Java Runtime Environment (JRE): Mendukung eksekusi program Java yang menggunakan operator.
+
+Java Development Kit (JDK): Mendukung penulisan, kompilasi, dan pengembangan program Java.
+
+Java IDE: Dapat digunakan pada berbagai IDE Java, seperti NetBeans, IntelliJ IDEA, dan Eclipse.
+
+Primitive Data Types: Sebagian besar operator dapat digunakan pada tipe data primitif sesuai aturan dan jenis operasinya.
+
+Boolean: Comparison Operators dan Logical Operators digunakan untuk menghasilkan atau mengolah nilai Boolean.
+
+## Reference
+W3Schools - Java Operators
+
+W3Schools - Java Arithmetic Operators
+
+W3Schools - Java Assignment Operators
+
+W3Schools - Java Comparison Operators
+
+W3Schools - Java Logical Operators
+
+W3Schools - Java Operator Precedence
