@@ -64,14 +64,13 @@ myCat.setAge(4);
 myCat.setAge(5); (umur nya 5 ,karena 5 angka valid)
 System.out.println(myCat.getAge());
 
+## Security and Privacy
+
 ## Technical Summary
-Contain of information about tecnical things
 
 ## Spesifications
-Contain of information about technology spesification
 
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
 
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
