@@ -1,17 +1,14 @@
 ---
-date: 2026-12-27 20:32:00 +0700
-title: Java Lambda
-group: Java
+date: 2026-12-29T09:00:00+07:00
+title: "Java Lambda"
+group: "Java"
 sorts: 6
-terms: programming
+terms: "programing"
 owner: Naura Tsabita
-description: Dokumentasi penjelasan tentang Java Lambda
+description: "Dokumenatasi bahasa pemrograman pada java bagian java lambda"
 ---
-# Java Lambda
 
 ## General
-### Definis
-
 ekspresi lambda merupakan bagian yang mulai diperkenalkan pada java 8. ekspresi lambda memudahkan penulisan kode menjadi lebih sederhana tanpa harus membuat method atau class baru. lambda dapat menerima data melalui parameter, kemudian menjalankan perintah atau menghasilkan suatu nilai. penulisannya menggunakan tanda `(->)` sebagai pemisah antara parameter dan bagian kode yang akan dijalankan. selain itu, lambda juga bisa menggunakan variable dari luar bloknya, asalkan nilai variabel tersebut tidak berubah.
 
 ### Sintaksis 
@@ -32,13 +29,13 @@ pada lambda yang sederhana, nilai bisa langsung ditulis setelah tanda panah `->`
 }
 ```
 
-## Atribute
+## Attribute
 1. ekspresi lambda menggunakan tanda panah (->) untuk memisahkan parameter dengan perintah yang akan dijalankan.
 2. dapat menggunakan variabel yang berasal dari luar blok kode, asalkan nilai variabel tersebut tidak diubah atau ditetapkan sebagai `final`.
 
-## contoh
+## Example
 
-### ekspresi lambda untuk operasi matematika
+### Code snipet 1
 
 ```
 interface Hitung {
@@ -61,7 +58,7 @@ public class Main {
 
 pada kode tersebut, interface `hitung` digunakan untuk menjalankan operasi matematika dengan dua angka. ekspresi lambda diterapkan untuk membuat perhitungan penjumlahan, perkalian, dan pengurangan tanpa perlu menggunakan method secara terpisah. hasil nya akan ditampilkan melalui ` System.out.println`.
 
-### Menggunakan Ekspresi Lambda
+### Code snipet 2
 
 ```
 import java.util.ArrayList;
@@ -84,7 +81,7 @@ public class Main {
 
 pada kode tersebut, `ArrayList` digunakan untuk menyimpan beberapa angka. Kemudian, `forEach()` digunakan untuk membaca setiap angka yang sudah dimasukkan. Lambda expression `(n) ->` berfungsi mengambil setiap angka dan menampilkannya ke layar menggunakan `System.out.println()`.
 
-### Lambda dalam Variabel
+### code snipet 3
 
 ```
 import java.util.ArrayList;
@@ -110,7 +107,7 @@ public class Main {
 
 pada kode tersebut, menggunakan `ArrayList` untuk menyimpan beberapa angka. Selanjutnya, `Consumer<Integer>` digunakan pada variabel tampilkan untuk menampung lambda expression. Setelah itu, `forEach()` digunakan untuk menampilkan angka yang sudah tersimpan satu per satu.
 
-### Lambda sebagai Parameter Metode
+### code snipet 4
 
 ```
 interface Pesan {
@@ -135,8 +132,7 @@ public class Main {
 
 kode ini, interface Pesan digunakan untuk mengolah teks yang dimasukkan. Lambda expression `salam` menambahkan tanda seru, sedangkan tanya menambahkan tanda tanya. Kedua lambda tersebut kemudian diberikan ke method `tampilkanPesan()` untuk diproses dan ditampilkan hasilnya.
 
-### lambda untuk menghitung persegi panjang
-
+### code snipet 5
 ```
 interface Luas {
     int hitung(int panjang, int lebar);
@@ -155,16 +151,19 @@ public class Main {
 
 Kode ini digunakan untuk menghitung luas persegi panjang dengan memasukkan nilai panjang dan lebar. Bagian persegiPanjang menggunakan ekspresi lambda untuk mengalikan kedua nilai tersebut. Setelah dihitung, hasilnya disimpan ke dalam variabel `hasil` dan ditampilkan ke layar.
 
-## keamanan dan privasi
+## Security and Privacy
 Pada Lambda Expression, hal yang perlu diperhatikan adalah ketika kode disimpan atau dikirim menggunakan serialization. Jika data tersebut berasal dari sumber yang tidak jelas, ada kemungkinan kode yang diterima bisa menimbulkan masalah saat dijalankan. Jadi, sebaiknya jangan sembarangan menggunakan hasil serialization dari pihak lain
 
-## ringkasan teknis
+## Technical Summary
 Ekspresi Lambda dipakai dengan antarmuka fungsional yang hanya mempunyai satu metode abstrak. Penulisannya menggunakan simbol panah (->) sebagai penghubung antara parameter dan instruksi yang akan dijalankan. Lambda dapat disimpan dalam variabel maupun diterapkan ketika memanggil metode, sehingga kode dapat ditulis dengan lebih ringkas.
 
-## kompatibilitas
+##  Spesifications
+Java Lambda memiliki aturan penulisan menggunakan tanda panah (->) dan harus diterapkan pada functional interface yang memiliki satu abstract method. Tipe data parameter boleh ditulis atau dikenali secara otomatis oleh Java.
+
+## Compability
 Ekspresi Lambda mulai tersedia pada Java 8. Fitur tersebut juga dapat digunakan di versi Java yang lebih baru.
 
-## refrensi 
+##  Reference
 - W3Schools. (n.d.). *Java lambda expressions*. https://www.w3schools.com/java/java_lambda.asp
 - GeeksforGeeks. (2026, December 18). *Lambda expressions in Java*. https://www.geeksforgeeks.org/java/lambda-expressions-java-8/
 - Stack Overflow. (2016, August 22). *What are the security risks in the serialization of a lambda expression* https://stackoverflow.com/questions/39078841/what-are-the-security-risks-in-the-serialization-of-a-lambda-expression
