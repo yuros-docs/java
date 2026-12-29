@@ -99,7 +99,9 @@ Tidak thread-safe, dan data sensitif tetap harus dilindungi.
 O(1) rata-rata pada HashSet.
 
 ## Specifications
-Paket java.util.
+- Package: java.util
+- Jenis: Interface
+- Implementasi: HashSet, TreeSet, LinkedHashSet
 
 ## Compatibility
 | Teknologi | Status |
@@ -108,4 +110,4 @@ Paket java.util.
 | Android | Didukung |
 
 ## Reference
-https://www.w3schools.com/java/java_set.asp
+W3Schools. (n.d.). *Java Set*. https://www.w3schools.com/java/java_set.asp
