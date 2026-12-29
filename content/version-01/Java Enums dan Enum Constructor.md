@@ -1,9 +1,9 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-28T09:00:00 +0700
 title: Java Enums dan Enum Constructor
 group: Java
-sort: 1
-terms: Progamming
+sort: 44
+terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian enum, konstruktor enum, dan contoh pada Java
 ---
