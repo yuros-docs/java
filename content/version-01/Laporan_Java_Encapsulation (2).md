@@ -70,17 +70,19 @@ System.out.println(myCat.getAge());
 ```
 
 ## Security and Privacy
+Terapkan defense in depth: Kombinasikan batasan modul (JPMS), konfigurasi serialisasi/DTO eksplisit, masking saat logging, dan kontrol akses di lapisan aplikasi/jaringan. Karena Enkapsulasi di level bahasa membantu mencegah bug dan penyalahgunaan tidak sengaja. bukan menggantikan autentikasi, otorisasi, enkripsi, atau isolasi proses. Sehingga perlu menerapkan defense in depth.
 
 ## Technical Summary
+-
 
 ## Spesifications
-
+- The Java Languange Specification
 ## Compability
 
 | Versi | Dukungan | Keterangan|
 | ----------- | ----------- | ----------- |
 | Kotlin 1.6+ (JVM)| Didukung  | Enkapsulasi didukung sejak versi tersebut |
 
-
 ## Reference
-- W3Schools. (n.d). Java Encapsulation. Retrieved December 29,2026, from https://www.w3schools.com/java/java_encapsulation.asp 
+- W3Schools. (2026). Java Encapsulation. https://www.w3schools.com/java/java_encapsulation.asp 
+- Oracle. (2024). The Java Languange Specification https://docs.oracle.com/javase/specs/jls/se22/html/index.html
