@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00|
-| **title** | Java Inheritance |
-| **group** | Java |
-| **sorts** | 36 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** | Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Java Inheritance |
+---
+date: 2026-12-29 T09:00:00+07:00
+title: Java Inheritance
+group: Java
+sorts: 36
+terms: programing
+owner: Muhamad Zulfi Alfa Rhizzi
+description: Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Java Inheritance
+---
 
 ## General
 Pewarisan (inheritance) di Java itu cara ngambil atribut dan method dari class induk (superclass/parent) ke class turunan (subclass/child) pakai kata kunci extends. Tujuannya biar kita tidak perlu nulis ulang kode yang sama, cukup nambahin fitur baru di class turunannya. Kalau mau ngunci class biar tidak bisa diwarisin lagi, pakai final.
@@ -63,7 +63,7 @@ public class Main {
   }
 }
 ```
-Di contoh 2 ini objek Laptop bisa manggil daya() yang diwarisin dari Perangkat sekaligus bukaEditor() yang hanya ada di Laptop
+Di contoh 2 ini objek Laptop bisa manggil daya() yang diwarisin dari Perangkat sekaligus bukaEditor() yang hanya ada di Laptop.
 ### Code snippet 3
 ```
 class Makhluk {
@@ -117,7 +117,7 @@ public class Main {
   }
 }
 ```
-Di contoh 4 ini karena email dikunci dengan private, subclass tidak bisa menyentuhnya langsung, jadi nilainya dibaca lewat method public bernama getEmail()
+Di contoh 4 ini karena email dikunci dengan private, subclass tidak bisa menyentuhnya langsung, jadi nilainya dibaca lewat method public bernama getEmail().
 ### Code snippet 5
 ```
 final class KonfigurasiTetap {
@@ -144,7 +144,14 @@ Di contoh 5 ini kita mau ngejaga file tetap bisa dirunning untuk latihan, sement
 ## Technical Summary
 Di Java, inheritance bekerja lewat single class inheritance dengan extends, sementara aturan akses kayak private, default, protected, public nentuin bagian mana aja yang terlihat oleh subclass. Penanda final di level class juga berhentiin rantai pewarisan sejak tahap kompilasi.
 
-## Compatibility
+## Spesifications
+- Kata kunci: extends itu untuk mewarisi class, kalau super untuk mengakses anggota class induk.
+- Satu class cuma bisa extends satu class aja, tapi bisa implements banyak interface.
+- Semua class di Java secara otomatis turunan dari class Object.
+- Constructor tidak ikut diwariskan, tapi constructor induk tetap dipanggil lewat super().
+- Method final tidak bisa di-override, dan class final tidak bisa diwarisi.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | JDK (CLI/PowerShell) | Tersedia | Mendukung penuh extends, protected, dan final |
@@ -153,4 +160,3 @@ Di Java, inheritance bekerja lewat single class inheritance dengan extends, seme
 
 ## Reference
 W3Schools. (n.d.). Java inheritance. W3Schools Online Web Tutorials. https://www.w3schools.com/java/java_inheritance.asp
-
