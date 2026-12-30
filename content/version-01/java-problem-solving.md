@@ -91,14 +91,15 @@ public class Main {
 ```
 Setelah diperbaiki, program dapat menghasilkan nilai yang benar untuk semua pengujian tersebut.
 
-## Attributes
+## Attribute
 - Input dan output: data masuk dan hasil.
 - *Pseudocode*: rencana dalam bahasa biasa.
 - `int` dan `double`: tipe angka.
 - Method: memudahkan pengujian berulang.
 - 
 ## Example
-### code snipet 1: Menghitung Jumlah Buku
+### code snipet 1: Coungting books
+
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -111,10 +112,12 @@ public class Main {
 ```text
 10
 ```
+
 **Penjelasan:**
 Program digunakan untuk menampilkan jumlah buku.
 
-## code snipet: 2 Menghitung Total Buku
+## code snipet 2: Calculating total books
+
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -128,10 +131,12 @@ public class Main {
 ```text
 8
 ```
+
 **Penjelasan:**
 Program digunakan untuk menghitung total buku.
 
-### code snipet 3: Menghitung Sisa Buku
+### code snipet 3: Calculating remaining books
+
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -145,10 +150,12 @@ public class Main {
 ```text
 6
 ```
+
 **Penjelasan:**
 Program digunakan untuk menghitung jumlah buku yang tersisa setelah dipinjam.
 
-## code snipet: Memeriksa Ketersediaan Buku
+## code snipet 4: Checking book availability
+
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -163,10 +170,12 @@ public class Main {
 ```text
 Buku tersedia
 ```
+
 **Penjelasan:**
 Program digunakan untuk memeriksa apakah buku masih tersedia.
 
-## code snipet 5: Menghitung Rata-Rata Peminjaman
+## code snipet 5: Calculating average book loans
+
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -181,6 +190,7 @@ public class Main {
 ```text
 4.0
 ```
+
 **Penjelasan:**
 Program digunakan untuk menghitung rata-rata jumlah peminjaman buku per hari.
 
@@ -192,7 +202,13 @@ Validasi input penting agar program tidak salah menghitung data perpustakaan.
 
 Empat langkah: pahami, rencanakan, kodekan, dan uji. Gunakan tipe angka yang tepat.
 
-## Compatibility
+## Spesifications
+
+Methods: main() dan convert().
+Formula: fahrenheit = celsius * 9.0 / 5 + 32
+Testing: Pengujian menggunakan beberapa nilai suhu untuk memastikan hasil perhitungan benar.
+
+## Compability
 
 | Teknologi | Keterangan |
 |---|---|
@@ -201,4 +217,4 @@ Empat langkah: pahami, rencanakan, kodekan, dan uji. Gunakan tipe angka yang tep
 | Scanner | Dapat membaca input pengguna. |
 
 ## Reference
-W3Schools. (n.d.). *Java Problem Solving*. Retrieved December 28, 2026, from https://www.w3schools.com/java/java_problem_solving.asp
+W3Schools. (n.d.). *Java Problem Solving*. Retrieved December 28, 2026 from https://www.w3schools.com/java/java_problem_solving.asp
