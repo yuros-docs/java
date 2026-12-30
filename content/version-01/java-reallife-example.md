@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 13:50:00 +0700
+date: 2026-12-26T13:50:00 +0700
 title: java-reallife-examples
 group: java
 sorts: 14
@@ -95,11 +95,11 @@ Kalau percabangan dipakai buat cek hak akses, syaratnya harus teliti. Input dari
  
 Urutan syarat perlu diperhatikan supaya hasilnya sesuai.
  
-## Specifications
+## Spesifications
  
 Aturannya ada di Java Language Specification.
  
-## Compatibility
+## Compability
  
 | Lingkungan | Mendukung | Catatan |
 |---|---|---|
