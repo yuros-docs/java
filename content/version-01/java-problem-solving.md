@@ -116,7 +116,7 @@ public class Main {
 **Penjelasan:**
 Program digunakan untuk menampilkan jumlah buku.
 
-## code snipet 2: Calculating total books
+### code snipet 2: Calculating total books
 
 ```java
 public class Main {
@@ -154,7 +154,7 @@ public class Main {
 **Penjelasan:**
 Program digunakan untuk menghitung jumlah buku yang tersisa setelah dipinjam.
 
-## code snipet 4: Checking book availability
+### code snipet 4: Checking book availability
 
 ```java
 public class Main {
@@ -174,7 +174,7 @@ Buku tersedia
 **Penjelasan:**
 Program digunakan untuk memeriksa apakah buku masih tersedia.
 
-## code snipet 5: Calculating average book loans
+### code snipet 5: Calculating average book loans
 
 ```java
 public class Main {
