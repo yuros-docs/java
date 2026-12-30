@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-27T22:30:00+07:00
 title: "JAVA WHILE LOOP"
 group: "JAVA"
 sorts: 16
@@ -181,7 +181,13 @@ Perulangan `while` memeriksa kondisi terlebih dahulu sehingga blok kode dapat ti
 Tidak ada spesifikasi khusus yang diberikan oleh sumber dokumentasi
 
 ## Compability
-- `while` dan `do/while` merupakan bagian dasar bahasa Java dan didukung oleh semua versi Java.
+
+| Teknologi | Kompatibilitas | Keterangan |
+|----|----|----|
+| Java (JDK 1.0 ke atas) | Didukung | `while` dan `do/while` merupakan pernyataan dasar bahasa Java. |
+| Tipe kondisi | Terbatas | Kondisi harus bertipe `boolean` atau `Boolean`. |
+| Kotlin | Didukung | Memiliki `while` dan `do/while` dengan konsep yang sama. |
+| JavaScript | Didukung | Memiliki `while` dan `do/while` dengan bentuk penulisan yang mirip. |
 
 ## Reference
 - W3Schools. (n.d.). Java while loop.
