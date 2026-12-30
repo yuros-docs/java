@@ -1,11 +1,11 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "JAVA INNER CLASS”
+title: "Java Inner Class"
 group: 3C
-sorts: 1
-terms: "programing"
+sorts: 39
+terms: "programming"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "class yang dibuat di dalam kelas lain"
 ---
 
 ## General
