@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "Java Debugging"
 group: "Java"
-sorts: 116
-terms: "programing"
+sorts: 48
+terms: "Programing"
 owner: Mutia Irzaini Rama
 description: "Teknik dasar menemukan dan memperbaiki bug pada program Java"
 ---
@@ -122,7 +122,7 @@ Perbaikan: `return p * l;`
 - Nonaktifkan sebagian kode dengan komentar untuk mempersempit lokasi bug.
 - Debugger pada IDE memungkinkan pemeriksaan nilai variabel secara langsung tanpa menambah print.
  
-## Specifications
+## Spesifications
  
 | Komponen | Keterangan |
 |---|---|
@@ -132,7 +132,7 @@ Perbaikan: `return p * l;`
 | Protokol debugging | Java Debug Wire Protocol (JDWP) |
 | Mengaktifkan assertion | opsi `-ea` |
  
-## Compatibility
+## Compability
  
 | Alat | Breakpoint | Step through | Antarmuka |
 |---|---|---|---|
