@@ -246,7 +246,12 @@ Contain of information about tecnical things
 Contain of information about technology spesification
 
 ## Compability
-Class `Collections` digunakan bersama struktur data Java seperti `ArrayList`.
+| struktur data | bisa dipakai dengan `Collections.sort()` |
+| --- | --- |
+| `ArrayList` | Ya |
+| `LinkedLisr` | Ya |
+| `HASHsET` | Tidak, karena bukan `List` |
+| `HashMap` | Tidak, karena bukan `List` |
 
 ## Reference
 - ref 1: W3Schools. (n.d.). *Java algorithms*. https://www.w3schools.com/java/java_algorithms.asp
