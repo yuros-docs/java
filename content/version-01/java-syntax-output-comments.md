@@ -2,7 +2,7 @@
 Date: 2026-12-26T21:00:00+0700 
 Title: "Java Syntax, Output, dan Comments." 
 Group: "Java" 
-Sorts: 3
+Sorts: 4
 Terms: "Programming"
 Owner: Aulia Hersyafira Harahap
 Description: "Penjelasan singkat mengenai Java Syntax (Syntax, Statements), Java Output (Print Text, Print Numbers), Java Comments"
