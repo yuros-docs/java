@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Java Date"
 group: "Java"
 sorts: 2
@@ -75,4 +75,4 @@ Tipe pada `java.time` bersifat immutable dan thread-safe, sehingga operasi aritm
 | `DateTimeFormatter` | Didukung | API 26+ / Desugaring | *Thread-safe* |
 
 ## Reference
-Java Date and Time. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/java/java_date.asp
+Java Date and Time. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/java/java_date.asp
