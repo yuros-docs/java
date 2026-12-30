@@ -1,7 +1,7 @@
 ---
 date: 2026-12-26
 title: "Java User Input"
-group: "Dart"
+group: "Java"
 sorts: 1
 terms: "programming-language"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
