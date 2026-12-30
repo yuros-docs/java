@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00 +0700
+date: 2026-12-28T09:00:00+07:00
 title: Java Enums dan Enum Constructor
 group: Java
-sort: 44
+sorts: 44
 terms: Programming
 owner: Arleska Nur Aprily
 description: Pengertian enum, konstruktor enum, dan contoh pada Java
@@ -138,14 +138,14 @@ enum Ukuran {
 ## Technical Summary
 Setiap konstanta enum adalah satu objek yang otomatis `public`, `static`, dan `final`. Objek tersebut dibuat satu kali saat enum pertama kali dimuat, dan saat itulah konstruktor dijalankan untuk setiap konstanta.
 
-## Specification
+## Spesification
 | Aspek | Keterangan | 
 |---|---|
 | Bahasa | Java | 
 | Tersedia sejak | Java 5 |
 | Kelas Induk | `java.lang.Enum` |
 
-## Compatibility
+## Compability
 | Bahasa | Dukungan enum | Konstruktor |
 |---|---|---|
 | Java | Ya | Ya |
