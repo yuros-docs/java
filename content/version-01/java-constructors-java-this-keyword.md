@@ -2,7 +2,7 @@
 date: 2026-12-27T11:00:00+07:00
 title: "Java Constructors dan Java this Keyword"
 group: "Java"
-sorts: 31 & 32
+sorts: 31
 terms: "programing"
 owner: Refa Medina
 description: "Dokumentasi 5 contoh Java Constructors dan Java this Keyword"
