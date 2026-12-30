@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Java For Loop"
 group: "Java"
 sorts: 17
-terms: "Programing"
+terms: "programing"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan struktur perulangan Java For Loop meliputi For Loop dasar, Nested Loops, For-Each Loop, dan contoh penerapannya."
 ---
@@ -21,7 +21,7 @@ Beberapa komponen dan variasi utama dalam modul Java For Loop meliputi:<br>
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -32,7 +32,7 @@ public class Main {
 }
 ```
 
-### code snippet 2
+###  code snipet 2
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -43,7 +43,7 @@ public class Main {
 }
 ```
 
-### code snippet 3
+###  code snipet 3
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -57,7 +57,7 @@ public class Main {
 }
 ```
 
-### code snippet 4
+###  code snipet 4
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -69,7 +69,7 @@ public class Main {
 }
 ```
 
-### code snippet 5
+###  code snipet 5
 ```java
 public class Main {
   public static void main(String[] args) {
@@ -102,4 +102,4 @@ public class Main {
 | Windows / macOS / Linux | Didukung Penuh | Berjalan lintas platform di atas Java Virtual Machine (JVM). |
 
 ## Reference
-• Refsnes Data. (2026). Java For Loop. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). Java For Loop. W3Schools. w3schools.com
