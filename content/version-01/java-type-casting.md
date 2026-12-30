@@ -3,14 +3,13 @@
 ### Title : Java Type Casting
 ### group : Java
 ### Sorts : 1
-### Terms : Java, Type Casting
+### Terms : Programming
 ### Owner : Naura Poppy Kirana
 ### Description : Dokumentasi mengenain konversi tipe data (Type Casting) dan operator dalam java, meliputi Arithmetic,Assignment, Comparison, Logical, dan Operator Precedence
 - - -
 
 # JAVA TYPE CASTING
 ## General
-### Definisi
 Type Casting adalah proses mengubah suatu tipe data ke tipe data lainnya. Contohnya, mengubah tipe data int menjadi double.
 Dalam bahasa Java, terdapat dua jenis Type Casting, yaitu:
 1. Widening Casting (Otomatis), yaitu proses mengubah tipe data yang ukurannya lebih kecil menjadi tipe data yang ukurannya lebih besar.
@@ -22,13 +21,13 @@ Dalam bahasa Java, terdapat dua jenis Type Casting, yaitu:
    Urutannya:
    2. double -> float -> long -> int -> char -> short -> byte
 
-### WIDENING CASTING
+WIDENING CASTING
 Widening Casting adalah proses mengubah tipe data yang ukurannya lebih kecil menjadi tipe data yang ukurannya lebih besar secara otomatis oleh Java.
 
 Proses ini dapat dilakukan secara otomatis karena tipe data yang lebih besar mampu menampung nilai dari tipe data yang lebih kecil tanpa kehilangan informasi.
 
 Contohnya, tipe data int dapat diubah menjadi double secara otomatis.
-### Contoh Asli dari W3Schools
+Contoh Asli dari W3Schools
 Java
 
 int myInt = 9;
@@ -43,8 +42,9 @@ Output :
 
 variabel myInt memiliki tipe data int dengan nilai 9. Kemudian, nilai tersebut dimasukkan ke dalam variabel myDouble yang menggunakan tipe data double.
 Java akan mengubah nilai tersebut secara otomatis dari 9 menjadi 9.0.
-## example
-### Contoh Tambahan 1. Mengubah Umur Menjadi Tipe Data Double
+
+# example
+### Code Snippet 1 - Mengubah Umur Menjadi Tipe Data Double
 Java
 
 int umur = 20;
@@ -58,7 +58,7 @@ Umur: 20
 Umur dalam double: 20.0
 
 Pada contoh ini, saya membuat variabel umur dengan tipe data int dan nilai 20. Kemudian, nilainya dimasukkan ke variabel umurDesimal yang menggunakan tipe data double. Java akan mengubahnya secara otomatis menjadi 20.0.
-### Contoh Tambahan 2. Mengubah Harga Barang Menjadi Double
+### Code Snippet 2 - Mengubah Harga Barang Menjadi Double
 Java
 
 int harga = 15000;
@@ -72,13 +72,15 @@ Harga awal: 15000
 Harga setelah casting: 15000.0
 
 Pada contoh ini, menggunakan harga barang sebesar 15000 dengan tipe data int. Selanjutnya, harga tersebut diubah menjadi tipe data double secara otomatis. Hasilnya menjadi 15000.0.
-### NARROWING CASTING
+
+NARROWING CASTING
 Narrowing Casting adalah proses mengubah tipe data yang ukurannya lebih besar menjadi tipe data yang ukurannya lebih kecil.
 
 Berbeda dengan Widening Casting, proses ini harus dilakukan secara manual dengan menuliskan tipe data tujuan di dalam tanda kurung () sebelum nilai atau variabel yang ingin diubah.
 
 Hal ini diperlukan karena proses perubahan tipe data bisa menyebabkan sebagian informasi hilang. Contohnya, angka di belakang koma akan hilang ketika tipe data double diubah menjadi int.
-### Contoh Asli dari W3Schools
+
+Contoh Asli dari W3Schools
 Java
 
 double myDouble = 9.78d;
@@ -94,7 +96,7 @@ Output:
 Pada contoh tersebut, variabel myDouble memiliki nilai 9.78 dengan tipe data double. Kemudian, nilainya diubah menjadi tipe data int menggunakan (int).
 
 Karena tipe data int tidak menyimpan angka di belakang koma, nilai 9.78 berubah menjadi 9. Jadi, angka desimalnya dihilangkan, bukan dibulatkan.
-### Contoh Tambahan 3. Mengubah Nilai Desimal Menjadi Bilangan Bulat
+### Code Snippet 3 - Mengubah Nilai Desimal Menjadi Bilangan Bulat
 Java
 
 double nilai = 87.9;
@@ -107,7 +109,7 @@ Nilai awal: 87.9
 Nilai setelah casting: 87
 
 Pada contoh ini, saya membuat variabel nilai dengan tipe data double dan nilai 87.9. Kemudian, nilai tersebut diubah menjadi int menggunakan (int). Angka di belakang koma akan dihilangkan sehingga hasilnya menjadi 87.
-### Contoh Tambahan 4. Mengubah Berat Badan Menjadi Bilangan Bulat
+### Code Snippet 4 -Mengubah Berat Badan Menjadi Bilangan Bulat
 Java
 
 double beratBadan = 52.8;
@@ -121,11 +123,13 @@ Berat badan awal: 52.8
 Berat badan setelah casting: 52
 
 menggunakan variabel beratBadan dengan tipe data double yang bernilai 52.8. Setelah diubah menjadi tipe data int, angka desimalnya dihilangkan sehingga hasilnya menjadi 52.
-### Real-Life Example (Contoh dalam Kehidupan Nyata)
+
+Real-Life Example (Contoh dalam Kehidupan Nyata)
 Type Casting juga bisa digunakan dalam perhitungan sehari-hari. Salah satu contohnya adalah menghitung persentase nilai yang diperoleh seseorang dari total nilai maksimal.
 
 Dalam perhitungan ini, Type Casting digunakan agar hasil pembagian berupa angka desimal (double), bukan hanya bilangan bulat (int).
-### Contoh Asli dari W3Schools
+
+Contoh Asli dari W3Schools
 Java
 
 // Menentukan nilai maksimal dalam permainan
@@ -165,7 +169,7 @@ Manual Casting: Proses konversi yang dilakukan dengan menuliskan tipe data tujua
 (int): Contoh penulisan casting untuk mengubah nilai menjadi int.
 
 (double): Contoh penulisan casting untuk mengubah nilai menjadi double.
-### Contoh Tambahan 5. Menghitung Rata-Rata Nilai Siswa
+## Code Snippet 5 - Menghitung Rata-Rata Nilai Siswa
 Java
 
 int nilai1 = 80;
