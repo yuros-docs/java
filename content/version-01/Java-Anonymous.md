@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "JAVA ANNONYMOUS"
-group: 3C
-sorts: 1
+group: JAVA
+sorts: 42
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Class tanpa nama yang dibuat dan langsung dipakai"
