@@ -143,7 +143,10 @@ public class Main {
 2. Kompilasi Lebih Aman: @Override mencegah kesalahan ketik (typo) nama metode atau perbedaan parameter yang sering menyebabkan metode baru tercipta alih-alih menimpa metode induk.
   
 ## Spesifications
-
+- Versi Java: Diperkenalkan sejak Java 5 (J2SE 5.0); atribut since dan forRemoval pada @Deprecated ditambahkan pada Java 9.
+- Paket Inti: java.lang (anotasi bawaan) dan java.lang.annotation (meta-annotation seperti @Retention, @Target, RetentionPolicy, ElementType).
+- Sintaks: Diawali simbol @ diikuti nama anotasi, dengan atau tanpa pasangan key = value di dalam tanda kurung.
+  
 ## Compability
 Tabel perbandingan padanan fitur metadata/anotasi pada berbagai bahasa pemrograman:
 
@@ -154,7 +157,6 @@ Tabel perbandingan padanan fitur metadata/anotasi pada berbagai bahasa pemrogram
 | **Python** | Decorators | `@staticmethod`, `@property` | Membungkus/memodifikasi perilaku fungsi atau kelas |
 | **TypeScript / JavaScript** | Decorators | `@Component`, `@Injectable` | Metadata dan konfigurasi kelas/metode |
 | **Kotlin** | Annotations | `@Deprecated`, `@JvmStatic` | Metadata yang kompatibel penuh dengan Java |
-
 
 ## Reference
 - Oracle. (n.d.). Annotations (The Java Tutorials). https://docs.oracle.com/javase/tutorial/java/annotations/
