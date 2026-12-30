@@ -15,7 +15,6 @@ Java Operators adalah simbol atau tanda yang digunakan untuk melakukan operasi p
 Operator digunakan untuk membantu melakukan berbagai perhitungan, membandingkan nilai, memberikan nilai pada variabel, serta menentukan kondisi tertentu dalam program.
 
 Contohnya, operator + digunakan untuk menjumlahkan dua buah nilai.
-
 Contoh Asli dari W3Schools
 
 Java
