@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 12:56:00 +0700
+date: 2026-12-24T09:00:00+07:00
 title: java-logical-operators
 group: java
 sorts: 14
