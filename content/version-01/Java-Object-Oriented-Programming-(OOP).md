@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 18:30:00 +0700
+date: 2026-12-23T09:00:00+07:00
 title: "Java Object-Oriented Programming (OOP)"
 group: "Java"
 sorts: 26
@@ -214,7 +214,7 @@ Dalam OOP, konsep encapsulation dapat membantu menjaga data agar tidak bisa diak
 
 OOP merupakan konsep pemrograman yang menggunakan class dan object. Konsep seperti encapsulation, inheritance, polymorphism, dan abstraction membantu membuat kode lebih terstruktur serta mudah dikembangkan.
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
@@ -242,6 +242,7 @@ Konsep OOP merupakan bagian dari Java dan dapat digunakan bersama fitur Java lai
 | Java Library | Menyediakan kumpulan class dan fungsi yang dapat digunakan dalam program Java. |
 | Java Framework | Membantu pengembangan aplikasi dengan memanfaatkan konsep OOP. |
 | Aplikasi Desktop, Web, dan Android | Dapat dikembangkan menggunakan Java dengan menerapkan konsep OOP. |
+
 ## Reference
 
 W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/java/java_oop.asp
