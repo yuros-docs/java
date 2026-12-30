@@ -1,19 +1,14 @@
-# JAVA FILES HANDLING 
-
-| Properti | Nilai |
-| :--- | :--- |
-| date | 2026-12-27 T09: 00 : 00+07 :00 |
-| title | Java files handling |
-| group | 3C |
-| sorts | 56, 57, 58, 59, 60 |
-| terms | programing |
-| owner | Sabrina Aulia Hafazah |
-| description | Penjelasan java files handling (membuat, menulis, membaca, mendapatkan informasi, dan menghapus file)|
-
+---
+date: 2026-12-24T09:00:00+07:00
+title: "java file handlings"
+group: "3C"
+sorts: "56, 57, 58, 59, 60"
+terms: "programing"
+owner: "sabrina aulia hafazah"
+description: "dokumentasi penjelasan java files handling (membuat, menulis, membaca, mendapatkan informasi, dan menghapus file)"
 ---
 
 ## General
-
 Java menyedikan fitur untuk mengelola file melalui package java.io. Salah satu class yang digunakan adalah File. Class ini untuk kita menentukan file/direktori yang ingin dikelola, memeriksa keberadaanya, melihat informasi file serta melakukan operasi seperti membuat dan menghapus file. Untuk mengelola class File, kita perlu mengimpor java.io.File, kemudian membuat objek dengan menentukan nama atau lokasi file yang ingin digunakan. 
 
 contoh: 
@@ -26,7 +21,6 @@ Pada contoh 'myObj' digunakan untuk mewakili file bernama 'filename.txt. Pembuat
 
 
 ## Attribute
-
 Class file mempunyai beberapa metode yanng dapat digunakan untuk mengelola dan mendapatkan informasi file yaitu : 
 
 | Metode | Tipe | Deskripsi |
@@ -43,11 +37,10 @@ Class file mempunyai beberapa metode yanng dapat digunakan untuk mengelola dan m
 |mkdir() | boolean | membuat direktori atau folder |
 
 ## Example
-
 5 contoh java handling file 
 
 ###  code snipet 1 -- membuat file 
-
+```
 Pada java, bisa membuat file baru memakai metode createNewFile() dari class file 
 
  import java.io.File;
@@ -86,9 +79,10 @@ Pada java, bisa membuat file baru memakai metode createNewFile() dari class file
 
   
 outputnya akan jadi "file created: filename.txt"
+```
 
 ###  code snipet 2 -- menulis file 
-
+```
 untuk pemula caara paling mudah untuk menulis teks ke dalam file adalah menggunakan class FileWriter. Pada contoh dibawah ini menggunakan FileWriter dengan cara write() untuk membuat dan menuliskan teks ke dalam file. Setelah selesai menulis, tutup menggunakan cara close(). Bisa juga menulis file menggunakan try-with-resources. Fitur ini memastikan writer ditutup secara otomatis, bahkan ketika terjadi keselahan. 
 
 contoh : 
@@ -125,9 +119,10 @@ contoh :
 
   
 outputnya akan menjadi "Successfully wrote to the file."
+```
 
 ###  code snipet 3 -- membaca file 
-
+```
 untuk membaca isi file teks, bisa menggunakan calss Scanner. Pada contoh berikut, class Scanner dipakai untuk mmebaca isi files yang telah dibuat sebelumnya. 
 
 Contoh : 
@@ -168,10 +163,10 @@ Contoh :
 
 
 Outputnya : "files in java might be tricky, but it is fun enough!"
-
+```
 
 ###  code snipet 4 -- mendapatkan informasi file
-
+```
 untuk mendapatkan informasi lebih lanjut mengenai sebuah file, bisa menggunakan beberapa cara dari class file 
 
 contoh : 
@@ -217,10 +212,10 @@ Writeable: true
 Readable: true
 
 File size in bytes: 0
-
+```
 
 ###  code snipet 5 -- menghapus file
-
+```
 untuk menghapus file dalam Java, bisa menggunakan metode delete()
 
 contoh : 
@@ -249,10 +244,9 @@ contoh :
 
 
 outputnya : Deleted the file: filename.txt
-
+```
 
 ## Security and Privacy
-
 -hak akses file, gunakan cara 'canRead() dan canWrite() untuk memeriksa izin membaca dan menulis file
 
 -perlindungan data, jangan menyimpan informasi pribadi atau data penting dalam file yang dapat diakses secara bebas 
@@ -261,7 +255,6 @@ outputnya : Deleted the file: filename.txt
 
 
 ## Technical Summary
-
 Java files menggunakan beberapa class dan cara yang mempunyai fungsi berbeda dalam proses pengelolaan file 
 
 -java.io.file - untuk menentukan dan mengelola informasi file/direktori
@@ -280,7 +273,6 @@ Java files menggunakan beberapa class dan cara yang mempunyai fungsi berbeda dal
 
 
 ## Spesifications
-
 -Bahasa pemrogramaan - Java 
 
 - Package utama - java.io
@@ -296,7 +288,6 @@ Java files menggunakan beberapa class dan cara yang mempunyai fungsi berbeda dal
 - fitur try-with-resources - tersedia sejak java 7
 
 ## Compability
-
 | Sistem Operasi | Format Path File | Keterangan |
 |---|---|---|
 | Windows | `C:\\Users\\name\\filename.txt` | Menggunakan garis miring terbalik (`\\`) yang ditulis dua kali dalam string Java. |
@@ -304,7 +295,6 @@ Java files menggunakan beberapa class dan cara yang mempunyai fungsi berbeda dal
 | Linux | `/home/name/filename.txt` | Menggunakan garis miring biasa (`/`). |
 
 ## Reference
-
 - W3Schools. (n.d.). Java files. https://www.w3schools.com/java/java_files.asp
 
 - W3Schools. (n.d.). Java create files. https://www.w3schools.com/java/java_files_create.asp
