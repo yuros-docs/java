@@ -182,7 +182,7 @@ Method merupakan bagian dari class yang berisi perintah untuk menjalankan tugas 
 | Non-static method | Method yang dipanggil melalui object dari class. |
 | Access modifier | Mengatur tingkat akses method, seperti `public` dan `private`. |
 
-## Compatibility
+## Compability
 
 Method pada Java dapat digunakan bersama berbagai fitur dan konsep Java lainnya. Method juga dapat diterapkan dalam berbagai jenis aplikasi berbasis Java.
 
