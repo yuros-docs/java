@@ -138,7 +138,7 @@ enum Ukuran {
 ## Technical Summary
 Setiap konstanta enum adalah satu objek yang otomatis `public`, `static`, dan `final`. Objek tersebut dibuat satu kali saat enum pertama kali dimuat, dan saat itulah konstruktor dijalankan untuk setiap konstanta.
 
-## Spesification
+## Spesifications
 | Aspek | Keterangan | 
 |---|---|
 | Bahasa | Java | 
