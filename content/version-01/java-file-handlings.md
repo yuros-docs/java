@@ -2,7 +2,7 @@
 date: 2026-12-24T09:00:00+07:00
 title: "java file handlings"
 group: "3C"
-sorts: "56, 57, 58, 59, 60"
+sorts: "56"
 terms: "programing"
 owner: "sabrina aulia hafazah"
 description: "dokumentasi penjelasan java files handling (membuat, menulis, membaca, mendapatkan informasi, dan menghapus file)"
