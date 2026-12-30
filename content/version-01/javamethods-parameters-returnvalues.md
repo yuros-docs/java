@@ -2,7 +2,7 @@
 date: 2026-12-26T20:00:00+07:00
 title: "Java Methods, Parameters, dan Return Values"
 group: "Java"
-sorts: 20, 22, 23
+sorts: 20
 terms: "programing"
 owner: puja rahma andini
 description: "Dokumentasi dasar pembuatan dan pemanggilan metode di Java, penggunaan parameter serta argumen, percabangan di dalam metode, dan nilai kembalian (return values) "
