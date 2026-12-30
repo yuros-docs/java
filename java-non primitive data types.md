@@ -3,7 +3,7 @@ date: 2026-12-29
 title: Java non-primitve data types
 group: Java
 sorts: 7
-terms:non-primitive, reference types, string, array, class, object
+terms: programming 
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai tipe data non-primitif dalam java
 ---
