@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Java User Input"
 group: "Java"
 sorts: 1
@@ -79,4 +79,4 @@ Validasi tipe dan batasi panjang input dari `System.in` sebelum diproses ke logi
 | `hasNextInt()` | Didukung | Didukung | Berguna untuk validasi sebelum baca |
 
 ## Reference
-Java User Input (Scanner class). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/java/java_user_input.asp
+Java User Input (Scanner class). (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/java/java_user_input.asp
