@@ -87,12 +87,21 @@ Cakupan: Gabungan materi metode dasar, parameter, if...else, dan return (5 conto
 ```
 ## Security and Privacy
 Pada contoh latihan ini tidak ada dampak privasi karena seluruh argumen bersifat statis dan tidak memproses data pengguna nyata.
+
 ## Technical Summary
 Secara teknis, pemanggilan metode static diikat ke kelas pada compile/class-loading time tanpa alokasi instans objek, sementara nilai return bertipe primitif seperti int diteruskan kembali ke frame pemanggil sesuai method signature dan tipe yang dideklarasikan.
+
 ## Spesifications
 Dokumentasi ini mengacu pada sintaks dasar Java SE (deklarasi kelas Main, metode static, tipe void dan int, kontrol if...else serta for) tanpa spesifikasi perangkat keras atau pustaka tambahan.
+
 ## Compability
-Konsep metode, parameter, percabangan if...else, dan return ini kompatibel penuh di seluruh ekosistem JDK/JVM (Java SE) modern maupun lama, serta dapat digunakan pada pengembangan Android berbasis Java dan proyek build seperti Maven atau Gradle. Perbedaan utama pada teknologi lain hanya terletak pada aturan packaging, framework (seperti Spring), atau entry point aplikasi.
+
+| Lingkungan / Versi | Status Kompatibilitas | Catatan |
+| :--- | :--- | :--- |
+| Java SE 8+ (LTS) | Didukung penuh | *Method*, parameter, `return`, dan *overloading* tidak berubah |
+| Java SE 17 / 21 (LTS) | Didukung penuh | Kompatibel tanpa perubahan pada contoh kode |
+| `javac` / Maven / Gradle | Didukung penuh | Dapat dikompilasi dengan *toolchain* Java standar |
+
 ## Reference
 - W3Schools. (n.d.). Java Methods. W3Schools.
 - W3Schools. (n.d.). Java Method Parameters. W3Schools.
