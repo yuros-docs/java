@@ -156,6 +156,9 @@ public class Main {
 - Kompilasi Ulang: Jika pola yang sama dipakai di dalam perulangan besar, kompilasi satu kali dengan Pattern.compile() di luar perulangan agar performa lebih cepat dibanding memanggil String.matches() berulang kali.
 
 ## Spesifications
+- Paket Inti: java.util.regex (tersedia sejak Java 1.4).
+- Kelas Utama: Pattern, Matcher, dan PatternSyntaxException.
+- Jenis Engine: NFA (Non-deterministic Finite Automaton) dengan dukungan backtracking, quantifier (greedy, reluctant, possessive), serta pengelompokan (capturing/non-capturing groups).
 
 ## Compability
 Tabel perbandingan padanan dukungan Regular Expression pada berbagai bahasa pemrograman:
