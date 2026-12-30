@@ -177,6 +177,6 @@ Tabel berikut menjelaskan perbandingan karakteristik dan kompatibilitas dari ket
 
 ## Reference
 
-- Oracle. (n.d.). *Class HashMap<K,V>*. Java Platform SE Documentation. Retrieved December 30, 2026, from https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html
+- Oracle. (n.d.). *Class HashMap<K,V>*. Java Platform SE Documentation. https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html
 - W3Schools. (n.d.). *Java HashMap, TreeMap, and LinkedHashMap*. Retrieved December 28, 2026, from https://www.w3schools.com/java/java_map.asp
 -
