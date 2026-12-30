@@ -159,4 +159,4 @@ Di Java, inheritance bekerja lewat single class inheritance dengan extends, seme
 | JShell | Terbatas | Cocok buat uji singkat, kurang pas buat struktur multi-file |
 
 ## Reference
-W3Schools. (n.d.). Java inheritance. W3Schools Online Web Tutorials. https://www.w3schools.com/java/java_inheritance.asp
+- ref 1: W3Schools. (n.d.). Java inheritance. W3Schools Online Web Tutorials. https://www.w3schools.com/java/java_inheritance.asp
