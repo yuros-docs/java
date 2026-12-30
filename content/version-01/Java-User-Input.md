@@ -5,7 +5,7 @@ group: "Java"
 sorts: 1
 terms: "programming-language"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
-description: "ransliterasi dan 5 contoh penggunaan kelas Scanner untuk input pengguna di Java"
+description: "Transliterasi dan 5 contoh penggunaan kelas Scanner untuk input pengguna di Java"
 ---
 
 ## General
