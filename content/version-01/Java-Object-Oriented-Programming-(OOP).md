@@ -242,6 +242,7 @@ Konsep OOP merupakan bagian dari Java dan dapat digunakan bersama fitur Java lai
 | Java Library | Menyediakan kumpulan class dan fungsi yang dapat digunakan dalam program Java. |
 | Java Framework | Membantu pengembangan aplikasi dengan memanfaatkan konsep OOP. |
 | Aplikasi Desktop, Web, dan Android | Dapat dikembangkan menggunakan Java dengan menerapkan konsep OOP. |
+
 ## Reference
 
 W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/java/java_oop.asp
