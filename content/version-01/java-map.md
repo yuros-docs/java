@@ -134,6 +134,37 @@ public class Main {
 }
 ```
 
+## Security and Privacy
+
+Penggunaan `HashMap`, `TreeMap`, dan `LinkedHashMap` melibatkan beberapa aspek keamanan dan privasi data yang perlu diperhatikan saat mengembangkan aplikasi:
+
+- **Keamanan Thread (*Thread-Safety*) & Kondisi Balapan (*Race Condition*)**: Ketiga implementasi ini **tidak disinkronkan (*non-synchronized*)**. Jika diakses dan dimodifikasi secara bersamaan oleh banyak *thread* tanpa sinkronisasi eksternal (seperti `Collections.synchronizedMap()`), dapat terjadi kerusakan data, *infinite loop* (pada versi Java lama), atau `ConcurrentModificationException`. Untuk lingkungan *multi-threading*, gunakan `ConcurrentHashMap`.
+- **Serangan Hash Collision (HashDoS)**: Pada `HashMap` dan `LinkedHashMap`, penyerang dapat mengirimkan banyak *key* yang sengaja dirancang menghasilkan nilai `hashCode()` yang sama untuk menurunkan performa aplikasi. Sejak Java 8, JVM memitigasi risiko ini dengan mengubah struktur *bucket* dari *linked list* menjadi *Red-Black Tree* jika jumlah tabrakan melebihi ambang batas (*treeify threshold* = 8).
+- **Perlindungan Data Sensitif dalam Memori**: Hindari menyimpan informasi sensitif (seperti kata sandi dalam bentuk *plain text*, token autentikasi, atau PII) secara langsung sebagai *key* atau *value* yang bertahan lama di memori tanpa enkripsi. Selain itu, hindari mencetak seluruh isi objek `Map` langsung ke *log* aplikasi karena berisiko membocorkan data rahasia.
+- **Risiko `NullPointerException`**: Menyisipkan *key* bernilai `null` ke dalam `TreeMap` akan memicu `NullPointerException` saat proses pengurutan. Pastikan validasi input dilakukan sebelum data masuk ke dalam struktur `Map`.
+
+## Technical Summary
+
+Secara arsitektural, ketiga kelas ini memiliki mekanisme internal yang berbeda untuk mengelola memori dan pencarian data:
+
+- **HashMap**: Menggunakan struktur data **Hash Table** (array dari *bucket*). Posisi penyimpanan ditentukan berdasarkan hasil `hashCode()` dari *key*. Sejak Java 8, jika terjadi tabrakan *hash* yang tinggi dalam satu *bucket*, struktur akan bertransisi otomatis dari *linked list* ke *balanced binary tree* untuk menjaga kompleksitas waktu terburuk di $O(\log n)$.
+- **LinkedHashMap**: Merupakan subkelas dari `HashMap` yang menambahkan **doubly-linked list** untuk menghubungkan semua entri. Hal ini memungkinkan iterasi mengikuti urutan penyisipan (*insertion order*) atau urutan akses (*access order* jika diaktifkan, berguna untuk membangun *LRU Cache*).
+- **TreeMap**: Mengimplementasikan antarmuka `NavigableMap` dan `SortedMap` menggunakan struktur data **Red-Black Tree** (*self-balancing binary search tree*). Hal ini menjamin operasi dasar (`get`, `put`, `remove`, `containsKey`) selalu berjalan dalam waktu logaritmik $O(\log n)$.
+- **Mekanisme Iterator**: Seluruh iterator yang dihasilkan oleh `keySet()`, `values()`, dan `entrySet()` bersifat **fail-fast**, artinya akan langsung melempar `ConcurrentModificationException` jika struktur *map* dimodifikasi secara langsung saat iterasi sedang berlangsung (selain melalui metode `remove()` milik iterator itu sendiri).
+
+## Spesifications
+
+Berikut adalah spesifikasi teknis standar dari ketiga implementasi `Map` dalam Java Collections Framework:
+
+- **Paket (*Package*)**: `java.util`
+- **Antarmuka Utama (*Superinterfaces*)**: `Map<K,V>` (untuk ketiganya); `SortedMap<K,V>` dan `NavigableMap<K,V>` (khusus `TreeMap`)
+- **Dukungan Generics**: Ya, menggunakan parameter tipe `<K, V>` (*Key*, *Value*) yang wajib berupa *reference type* (bukan tipe data primitif seperti `int`, melainkan `Integer`)
+- **Kapasitas Awal & Load Factor Default**:
+  - `HashMap` & `LinkedHashMap`: Kapasitas awal default `16`, *load factor* default `0.75` (kapasitas akan digandakan saat ukuran melebihi 75% dari kapasitas saat ini)
+  - `TreeMap`: Tidak menggunakan kapasitas awal tetap maupun *load factor* karena ukuran pohon bertambah secara dinamis sesuai jumlah node
+- **Serialisasi**: Ketiga kelas mengimplementasikan antarmuka `Serializable` dan `Cloneable`
+- **Sinkronisasi**: Tidak disinkronkan (*Not Thread-Safe*)
+
 ## Compability
 
 Tabel berikut menjelaskan perbandingan karakteristik dan kompatibilitas dari ketiga implementasi `Map` di Java:
@@ -146,4 +177,6 @@ Tabel berikut menjelaskan perbandingan karakteristik dan kompatibilitas dari ket
 
 ## Reference
 
+- Oracle. (n.d.). *Class HashMap<K,V>*. Java Platform SE Documentation. Retrieved December 30, 2026, from https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html
 - W3Schools. (n.d.). *Java HashMap, TreeMap, and LinkedHashMap*. Retrieved December 28, 2026, from https://www.w3schools.com/java/java_map.asp
+-
