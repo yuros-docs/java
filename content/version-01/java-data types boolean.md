@@ -8,8 +8,7 @@ owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai penggunaan tipe data boolean dalam java
 ---
 # General
-## 1. Pengertian Java types boolean
-  Boolean adalah tipe data yang hanya memiliki dua kemungkinan, yaitu true dan false. Tipe data ini digunakan untuk menentukan apakah suatu kondisi benar atau salah
+Boolean adalah tipe data yang hanya memiliki dua kemungkinan, yaitu true dan false. Tipe data ini digunakan untuk menentukan apakah suatu kondisi benar atau salah
 # Attribute
 - boolean: tipe data buat nyimpen nilai logika
 - true: menunjukkan kondisi benar
@@ -65,11 +64,13 @@ Beberapa hal yang perlu diperhatikan:
 # Technical Summary
 boolean adalah tipe data primitif dalam java yang hanya memiliki nilai true dan false
 # Compatibility
-Boolean dapat digunakan bersama:
-- java If Else untuk membuat keputusan
-- java While Loop untuk mengatur perulangan
-- java Operators untuk membandingkan kondisi
-- java Logical Operators untuk menggabungkan kondisi
-- java Variables untuk menyimpan nilai logika
+| No. | Boolean dapat digunakan bersama | 
+|---|---|
+| 1. | Java If Else untuk membuat keputusan |
+| 2. | Java While Loop untuk mengatur perulangan |
+| 3. | Java Operators untuk membandingkan kondisi |
+| 4. | Java Logical Operators untuk menggabungkan kondisi |
+| 5. | Java Variables untuk menyimpan nilai logika |
+
 # Reference
 W3Schools. (n.d.). *Java Boolean Data Types*. Retrieved December 27, 2026, from https://www.w3schools.com/java/java_data_types_boolean.asp
