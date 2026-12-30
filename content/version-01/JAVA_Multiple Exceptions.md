@@ -1,25 +1,25 @@
 ---
-tanggal: 26 Desember 2026
-judul: JAVA Multiple Exceptions
-kelompok: ""
-jenis: 3
-ketentuan: pemograman
-pemilik: Raisha Robiatus Sholihah
-keterangan: Penjelasan JAVA Multiple Exceptions beserta contoh kode
+date: 2026-12-26T09:00:00+07:00
+title: "Java Multiple Exception"
+group: "Java"
+sorts: 49
+terms: "programing"
+owner: Raisha Robiatus Sholihah
+description: "Penjelasan JAVA Multiple Exceptions beserta contoh kode"
 ---
 
-#### General ####
+## General ##
 Multiple Exceptions adalah pendekatan penanganan beberapa jenis kesalahan yang berpotensi muncul dari satu blok try. Pendekatan ini dipakai ketika satu bagian kode dapat gagal karena alasan berbeda misalnya gagal parsing angka sekaligus pembagian nol, atau kesalahan indeks sekaligus kesalahan perhitungan sehingga penanganan dapat dibedakan per jenis error atau digabung bila responsnya sama.
 
-#### Attribute ####
+## Attribute ##
 * Subject: Multiple Exceptions (multiple catch dan multi-catch dengan |)
 * Language & Platform: Java (multi-catch | diperkenalkan pada Java SE 7)
 * Core Keywords & Operators: try, catch, finally, operator | (multi-catch)
 * Key Exception Types: NumberFormatException, ArithmeticException, ArrayIndexOutOfBoundsException, NullPointerException, StringIndexOutOfBoundsException, Exception
 * Primary Use Cases: Membedakan respons tiap jenis error atau menyatukan penanganan error yang memiliki respons identik
 
-#### Example ####
-##### code snipet 1 #####
+## Example ##
+### code snipet 1 ###
 Dua blok catch terpisah untuk menangani NumberFormatException dan ArithmeticException:
 ```
 public class Contoh1 {
@@ -36,7 +36,7 @@ public class Contoh1 {
 }
 ```
 
-##### code snipet 2 #####
+### code snipet 2 ###
 Kombinasi akses elemen array dan operasi pembagian dalam satu blok try:
 ```
 public class Contoh2 {
@@ -53,7 +53,7 @@ public class Contoh2 {
 }
 ```
 
-##### code snipet 3 #####
+### code snipet 3 ###
 Menempatkan catch (Exception e) di urutan terakhir setelah exception yang lebih spesifik:
 ```
 public class Contoh3 {
@@ -70,7 +70,7 @@ public class Contoh3 {
 }
 ```
 
-##### code snipet 4 #####
+### code snipet 4 ###
 Menggunakan multi-catch (|) untuk menangani beberapa exception dengan pesan yang sama:
 ```
 public class Contoh4 {
@@ -85,7 +85,7 @@ public class Contoh4 {
 }
 ```
 
-##### code snipet 5 #####
+### code snipet 5 ###
 Menggabungkan multiple catch dengan blok finally untuk operasi string:
 ```
 public class Contoh5 {
@@ -104,27 +104,27 @@ public class Contoh5 {
 }
 ```
 
-#### Security and Privacy ####
+## Security and Privacy ##
 * Cegah Penangkapan Terlalu Luas Tanpa Kontrol: Menangkap Exception terlalu dini dapat menyembunyikan bug atau kesalahan keamanan tak terduga; selalu letakkan exception spesifik di awal.
 * Hindari Kebocoran Informasi Spesifik Error: Samakan pesan error pada multi-catch bila tidak perlu membedakan jenis kegagalan teknis kepada pengguna.
 * Jaga Konsistensi Status Aplikasi: Pastikan status data tetap konsisten ketika salah satu operasi di dalam try gagal dan melompati sisa baris di blok tersebut.
 
-#### Technical Summary ####
+## Technical Summary ##
 * First-Match Rule: Jika terjadi exception di try, hanya blok catch pertama yang cocok dengan tipe exception yang dijalankan.
 * Urutan Spesifik ke Umum: Exception spesifik harus berada sebelum superclass-nya (Exception); jika superclass diletakkan lebih dulu, akan terjadi compile error (unreachable catch block).
 * Multi-Catch (|): Memungkinkan beberapa tipe exception ditangani satu blok catch; tipe-tipe yang digabungkan tidak boleh memiliki relasi subclass/superclass langsung dalam satu |.
 
-#### Spesifications ####
+## Spesifications ##
 * Versi Minimum Multi-Catch: Java SE 7 (catch (ExA | ExB e)).
 * Parameter Multi-Catch: Variabel exception pada multi-catch bersifat implicitly final sehingga tidak dapat di-reassign di dalam blok catch.
-*Kombinasi finally: Dapat dikombinasikan dengan satu atau beberapa blok catch untuk penutupan alur eksekusi.
+* Kombinasi finally: Dapat dikombinasikan dengan satu atau beberapa blok catch untuk penutupan alur eksekusi.
 
-#### Compability ####
+## Compability ##
 |Technology / Feature|Compatibility Status|Notes|
 |--------------------|--------------------|-----|
-|Java SE 7 dan yang lebih baru|Supported|Mendukung multiple catch berurutan dan sintaks multi-catch (|).|
-|Java SE 6 dan sebelumnya|Partially Supported|Mendukung beberapa blok catch terpisah, tetapi belum mendukung multi-catch (|).|
+|Java SE 7 dan yang lebih baru|Supported|Mendukung multiple catch berurutan dan sintaks multi-catch (/).|
+|Java SE 6 dan sebelumnya|Partially Supported|Mendukung beberapa blok catch terpisah, tetapi belum mendukung multi-catch (/).|
 |Java Standard Library (java.lang, java.util)|Supported|Kompatibel dengan seluruh tipe exception bawaan Java.| 
 
-#### Reference ####
+## Reference ##
 W3Schools. (t.t.). Java multiple exceptions. Diakses 26 Desember 2026, dari https://www.w3schools.com/java/java_exceptions_multiple.asp
