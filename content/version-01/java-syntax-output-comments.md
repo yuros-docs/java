@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-26T21:00:00+0700 
-Title: "Java Syntax, Output, dan Comments." 
-Group: "Java" 
-Sorts: 4
-Terms: "Programming"
-Owner: Aulia Hersyafira Harahap
-Description: "Penjelasan singkat mengenai Java Syntax (Syntax, Statements), Java Output (Print Text, Print Numbers), Java Comments"
+date: 2026-12-26T21:00:00+0700 
+title: "Java Syntax, Output, dan Comments." 
+group: "Java" 
+sorts: 4
+terms: "Programming"
+owner: Aulia Hersyafira Harahap
+description: "Penjelasan singkat mengenai Java Syntax (Syntax, Statements), Java Output (Print Text, Print Numbers), Java Comments"
 ---
 
 ## General
@@ -14,7 +14,7 @@ Java adalah bahasa pemrograman berorientasi objek yang populer dan banyak diguna
 ## Attribute
 Cakupan materi pada pemrograman Java ini meliputi Syntax, Statements, Output Text, Output Numbers, dan Comments. Format keluaran standar ditampilkan melalui konsol menggunakan `System.out`. Pada penulisan kode, Java menerapkan aturan *case-sensitive* yang membedakan huruf besar dan kecil, serta mewajibkan nama file `.java` sama persis dengan nama `public class` (contohnya `Main.java`).
 
-## Example:
+## Example
 
 1. Contoh Struktur dasar program
 ```
@@ -74,7 +74,7 @@ Topik dasar ini tidak memproses data pribadi, kata sandi, atau koneksi jaringan 
 ## Technical Summary
 Secara teknis, program Java memiliki titik masuk di public static void main(String[] args) dan menjalankan setiap statement secara berurutan di dalam blok {} dengan tanda titik koma (;) sebagai pemisah instruksi. Kode sumber akan dikompilasi menjadi bytecode sebelum dijalankan oleh JVM, sedangkan seluruh komentar diabaikan oleh compiler.
 
-## Specifications
+## Spesifications
 Dokumentasi ini mengacu pada platform Java SE (Standard Edition) dengan keluaran konsol menggunakan java.lang.System.out (PrintStream). Nilai yang dicetak dapat berupa teks (string literal dalam tanda kutip "...") maupun angka dan operasi aritmetika seperti penjumlahan (+) dan perkalian (*).
 
 ## Compability
