@@ -89,6 +89,8 @@ public class Main {
 }
 ## Security and Privacy
 tipe data non-primitif bisa digunakan buat ngelola informasi yang lebih kompleks, jadi harus diliat keamnan data nya
+## Specifications
+Tidak ditemukan
 ## Technical Summary
 non-primitive data types disebut juga reference types karena merujuk pada objek
 ## Compatibility
