@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 10:58:00 +0700
+date: 2026-12-28T22:24:35+07:00
 title: java-short-hand-if-else
 group: java
 sorts: 14
