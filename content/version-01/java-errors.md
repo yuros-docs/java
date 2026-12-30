@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "Java Errors"
 group: "Java"
-sorts: 115
-terms: "programing"
+sorts: 47
+terms: "Programing"
 owner: Mutia Irzaini Rahma
 description: "Pengenalan jenis-jenis error pada Java, contoh, dan cara memperbaikinya"
 ---
@@ -102,7 +102,7 @@ Perbaikan: `int rata = (a + b) / 2;`
 - Logical error tidak selalu menghasilkan pesan, sehingga perlu diuji dengan berbagai input.
 - Kebiasaan baik: gunakan nama variabel yang jelas, baca pesan error beserta nomor barisnya, periksa titik koma dan kurung kurawal, serta periksa salah ketik.
  
-## Specifications
+## Spesifications
  
 | Komponen | Keterangan |
 |---|---|
@@ -112,7 +112,7 @@ Perbaikan: `int rata = (a + b) / 2;`
 | Menjalankan | `java NamaFile` |
 | Kelas induk error dan exception | `java.lang.Throwable` |
  
-## Compatibility
+# Compability
  
 Perbandingan konsep error Java dengan teknologi lain:
  
