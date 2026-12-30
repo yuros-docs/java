@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "Java Algorithms"
-group: "Java"
+title: "java algorithms"
+group: "java"
 sorts: 2
 terms: "programming"
 owner: Laras Kinanthi Annanto
-description: "Searching, sorting, iterating, dan algoritma collections di Java"
+description: "searching, sorting, iterating, dan algoritma collections di java"
 ---
 
 ## General
@@ -237,13 +237,13 @@ System.out.println(Collections.min(numbers));
 ```
 
 ## Security and Privacy
-Contain of information about security and privacy
+`Collections.shuffle()` bawaan tidak cocok untuk kebutuhan keamanan. kalau urut acak harus sulit ditebak, pakai `SecureRandom`
 
 ## Technical Summary
-Contain of information about tecnical things
+Algoritma bawaan java ada di class `Collections`, di oakai untuk mencari, mengurutkan, mengacak, menghitung, dan menukar elemen.
 
 ## Spesifications
-Contain of information about technology spesification
+`binarySearch()` butuh daftar yang sudah diurutkan
 
 ## Compability
 | struktur data | bisa dipakai dengan `Collections.sort()` |
