@@ -113,16 +113,21 @@ while (it.hasNext()) {
 ```
 
 ## Security and Privacy
-Contain of information about security and privacy
+`remove()` mengubah isi koleksi asli, bukan salinannya. Jadi pastikan kondisi benar supaya data tidak terhapus tanpa sengaja.
 
 ## Technical Summary
-Contain of information about tecnical things
+Iterator() menghasilkan `iterator`, lalu `hasNext()` mengecek item, `next()` mengambil, dan `remove()` menghapusnya.
 
 ## Spesifications
-Contain of information about technology spesification
+-
 
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
+| Struktur data | `iterator` |
+| --- | --- |
+| `ArrayList` | bisa |
+| `LinkedList` | bisa |
+| `HashSet` | bisa |
+| `HashMap` | tidak bisa langsung, lewat `keySet()`, `values()`, atau `entrySet()` |
 
 ## Reference
 - ref 1: W3Schools. (n.d.). *Java iterator*. https://www.w3schools.com/java/java_iterator.asp
