@@ -9,7 +9,7 @@ description: "Transliterasi dan 5 contoh penggunaan kelas Scanner untuk input pe
 ---
 
 ## General
-Kelas Scanner dari paket java.util digunakan untuk mendapatkan input dari pengguna melalui keyboard. Method umum di antaranya: nextlnt() (bilangan bulat), nextDouble() (desimal), nextBoolean(). Input yang tidak sesuai tipe memunculkan InputMismatchException.
+Kelas Scanner dari paket java.util digunakan untuk mendapatkan input dari pengguna melalui keyboard. Method umum di antaranya: Nextlnt() (bilangan bulat), nextDouble() (desimal), nextBoolean(). Input yang tidak sesuai tipe memunculkan InputMismatchException.
 
 ## Attribute
 - `java.util.Scanner`
