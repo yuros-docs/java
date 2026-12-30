@@ -149,7 +149,7 @@ Fitur dasar Java Constructors dan Java this Keyword dalam pemrograman Java berba
 
 ## Compability
 
-| Platform | Keterangan Ringkas |
+| Platform | Keterangan |
 |---|---|
 | Java Development Kit (JDK) | Mendukung kompilasi kode Java. |
 | Java Runtime Environment (JRE) | Mendukung eksekusi program Java. |
