@@ -219,7 +219,7 @@ Readable: true
 File size in bytes: 0
 
 
-###  code snipet 5 -- menghapus file 
+###  code snipet 5 -- menghapus file
 
 untuk menghapus file dalam Java, bisa menggunakan metode delete()
 
