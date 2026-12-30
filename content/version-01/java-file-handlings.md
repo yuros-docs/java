@@ -170,7 +170,7 @@ Contoh :
 Outputnya : "files in java might be tricky, but it is fun enough!"
 
 
-###  code snipet 4 -- mendapatkan informasii file
+###  code snipet 4 -- mendapatkan informasi file
 
 untuk mendapatkan informasi lebih lanjut mengenai sebuah file, bisa menggunakan beberapa cara dari class file 
 
