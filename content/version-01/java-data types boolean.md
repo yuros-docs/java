@@ -14,7 +14,7 @@ Boolean adalah tipe data yang hanya memiliki dua kemungkinan, yaitu true dan fal
 - true: menunjukkan kondisi benar
 - false: menunjukkan kondisi salah
 - conditional testing: pengujian suatu kondisi menggunakan nilai logika
-# Example
+## Example
 ### Code Snipet 1 
 public class Main {
     public static void main(String[] args) {
@@ -61,7 +61,7 @@ Beberapa hal yang perlu diperhatikan:
 2. jangan hanya mengandalkan nilai Boolean dari input pengguna untuk memberikan hak akses
 3. informasi persetujuan pengguna harus dikelola secara tepat
 4. status autentikasi harus diperiksa melalui mekanisme keamanan yang sesuai
-## Spesification
+## Spesifications
 tidak ditemukan
 ## Technical Summary
 boolean adalah tipe data primitif dalam java yang hanya memiliki nilai true dan false
