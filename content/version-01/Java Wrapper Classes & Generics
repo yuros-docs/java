@@ -1,0 +1,175 @@
+date: 2026-12-24T09:00:00+07:00
+title: "Java Wrapper Classes & Generics"
+group: "Java"
+sorts: 3
+terms: "programming"
+owner: An Nissa Aulia Hidayat
+description: "Wrapper class untuk tipe primitif dan generics untuk kode yang fleksibel"
+
+General
+
+Materi ini membahas Wrapper Classes dan Generics pada Java.
+
+Attribute
+
+Bahasa dokumen: Indonesia. Tingkat: pemula. Topik: Java Wrapper Classes & Generics.
+
+Example
+
+Java Wrapper Classes
+
+Sumber: https://www.w3schools.com/java/java_wrapper_classes.asp
+
+Wrapper class mengubah tipe data primitif menjadi objek, misalnya int menjadi Integer.
+
+Contoh 1 — Membuat Integer
+
+public class Main {
+  public static void main(String[] args) {
+    Integer angka = 5;
+    System.out.println(angka);
+  }
+}
+
+Penjelasan: Integer adalah wrapper untuk int.
+
+Contoh 2 — Unboxing
+
+public class Main {
+  public static void main(String[] args) {
+    Integer a = 10;
+    int b = a;
+    System.out.println(b);
+  }
+}
+
+Penjelasan: Objek diubah kembali menjadi primitif.
+
+Contoh 3 — Teks ke angka
+
+public class Main {
+  public static void main(String[] args) {
+    int n = Integer.parseInt("25");
+    System.out.println(n + 5);
+  }
+}
+
+Penjelasan: parseInt mengubah teks menjadi int.
+
+Contoh 4 — Angka ke teks
+
+public class Main {
+  public static void main(String[] args) {
+    Integer n = 100;
+    String s = n.toString();
+    System.out.println(s.length());
+  }
+}
+
+Penjelasan: toString mengubah angka menjadi teks.
+
+Contoh 5 — Di ArrayList
+
+import java.util.ArrayList;
+public class Main {
+  public static void main(String[] args) {
+    ArrayList<Integer> list = new ArrayList<>();
+    list.add(7);
+    System.out.println(list);
+  }
+}
+
+Penjelasan: Collection membutuhkan wrapper class.
+
+Java Generics
+
+Sumber: https://www.w3schools.com/java/java_generics.asp
+
+Generics membuat class dan method dapat dipakai untuk berbagai tipe data dengan pemeriksaan tipe saat kompilasi.
+
+Contoh 1 — Generic class
+
+class Box<T> { T isi; }
+public class Main {
+  public static void main(String[] args) {
+    Box<String> b = new Box<>();
+    b.isi = "Buku";
+    System.out.println(b.isi);
+  }
+}
+
+Penjelasan: T diganti tipe yang dipilih.
+
+Contoh 2 — Generic method
+
+public class Main {
+  static <T> void cetak(T x) { System.out.println(x); }
+  public static void main(String[] args) {
+    cetak("Halo");
+    cetak(5);
+  }
+}
+
+Penjelasan: Satu method menerima berbagai tipe.
+
+Contoh 3 — Dua tipe
+
+class Pasangan<K, V> { K kunci; V nilai; }
+public class Main {
+  public static void main(String[] args) {
+    Pasangan<String, Integer> p = new Pasangan<>();
+    p.kunci = "umur";
+    p.nilai = 17;
+    System.out.println(p.kunci + " " + p.nilai);
+  }
+}
+
+Penjelasan: Class dapat memiliki dua parameter tipe.
+
+Contoh 4 — Bounded type
+
+public class Main {
+  static <T extends Number> double dobel(T x) { return x.doubleValue() * 2; }
+  public static void main(String[] args) {
+    System.out.println(dobel(4));
+  }
+}
+
+Penjelasan: T dibatasi pada turunan Number.
+
+Contoh 5 — Generic collection
+
+import java.util.ArrayList;
+public class Main {
+  public static void main(String[] args) {
+    ArrayList<String> kota = new ArrayList<>();
+    kota.add("Jakarta");
+    System.out.println(kota.get(0));
+  }
+}
+
+Penjelasan: ArrayList hanya menerima String.
+
+Security and Privacy
+
+Validasi input sebelum parseInt agar program tidak berhenti karena NumberFormatException.
+
+Technical Summary
+
+Wrapper membungkus primitif, generics menjaga keamanan tipe.
+
+Spesifications
+
+JDK dan editor kode.
+
+Compability
+
+Contoh memakai diamond operator sehingga perlu Java 7 atau lebih baru.
+
+Reference
+
+• https://www.w3schools.com/java/java_wrapper_classes.asp
+• https://www.w3schools.com/java/java_generics.asp
+
+
+
