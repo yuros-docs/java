@@ -1,11 +1,11 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "title"
-group: ""
-sorts: 1
+title: "Java Variabel"
+group: "Java"
+sorts: 7
 terms: "programing"
 owner: your name
-description: "content description"
+description: "Dokumentasi Java Variabel"
 ---
 ----
 
@@ -23,11 +23,9 @@ dan multiple variable ialah gabungan beberapa variabel dengan tipe data yang sam
 
 ## Example
 
-###  code snipet 1
-
 ### Code snippet 1: Deklarasi Variabel
 
-</>Java
+```
 public class Contoh02_PrintDanGabung {
     public static void main(String[] args) {
         String namaDepan = "Anifa ";
@@ -46,11 +44,11 @@ public class Contoh02_PrintDanGabung {
         System.out.println("Tanpa kurung (jadi teks)  : " + nilaiTugas + nilaiUjian);
     }
 }
-
-
+```
+```
 ### code snipet 2
 
-</> Java
+
 public class Contoh03_MultipleVariables {
     public static void main(String[] args) {
         int nilaiSql = 88, nilaiJava = 90, nilaiDart = 86;
@@ -62,9 +60,9 @@ public class Contoh03_MultipleVariables {
     }
 }
 
-
+```
 ###  code snipet 3
-
+```
 public class Contoh04_IdentifiersDanFinal {
     public static void main(String[] args) {
         final int MENIT_PER_JAM = 60;
@@ -81,13 +79,13 @@ public class Contoh04_IdentifiersDanFinal {
     }
 }
 
-
+```
 ###  code snipet 4
 
-```java
+```
 public class Contoh05_RealLifeMahasiswa {
     public static void main(String[] args) {
-        // Data Mahasiswa
+     Data Mahasiswa
         String namaMahasiswa = "Anifa";
         int nim = 2303003;
         int umur = 20;
@@ -101,7 +99,7 @@ public class Contoh05_RealLifeMahasiswa {
         System.out.println("UKT   : Rp" + biayaUkt);
         System.out.println("Grade : " + gradeAlgoritma);
 
-        // Luas Ruang Kelas
+     Luas Ruang Kelas
         int panjang = 10;
         int lebar = 8;
         int luas = panjang * lebar;
@@ -114,7 +112,8 @@ public class Contoh05_RealLifeMahasiswa {
 }
 
 ###  code snipet  5
-```java
+
+```
 public class Contoh01_VariabelDasar {
     public static void main(String[] args) {
         String nama = "Anifa";
@@ -129,7 +128,7 @@ public class Contoh01_VariabelDasar {
         System.out.println("Predikat   : " + predikat);
         System.out.println("Aktif      : " + aktif);
 
-        // Mengubah nilai variabel
+         Mengubah nilai variabel
         ipk = 3.92f;
         System.out.println("IPK baru   : " + ipk);
     }
