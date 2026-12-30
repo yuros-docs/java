@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Java Packages/API |
-| **group** | Java |
-| **sorts** | 35 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** | Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Java Packages/API |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Java Packages/API"
+group: "Java"
+sorts: 35
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Java Packages/API"
+---
 
 ## General
 Package di Java itu ibarat folder buat ngelompokkin class yang saling nyambung biar kode rapi dan tidak bentrok, terus gampang dicari pas ada error. Ada dua jenis utamanya: 
@@ -95,11 +95,18 @@ Di contoh 5 ini kita nunjukkin cara untuk compile dan menjalankannya di terminal
 ## Technical Summary
 Di Java, struktur package terikat langsung ke susunan folder dan classpath saat compile maupun runtime. Saat javac -d . dirunning, compiler menaruh file .class ke subfolder yang cocok sama nama package, terus JVM mencarinya sesuai urutan classpath yang diberikan.
 
-## Compatibility
+## Spesifications
+- Deklarasi package ditulis sebelum import dan class.
+- Import satu class pakai nama lengkapnya, import seluruh class dalam package pakai *.
+- Package java.lang otomatis ter-import.
+- Struktur folder mengikuti nama package.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | JDK (CLI / PowerShell) | Tersedia | Mendukung penuh package, import, dan javac -d |
 | IDE (VS Code / IntelliJ / Eclipse) | Tersedia | Struktur folder package biasanya dibuatkan otomatis |
 | JShell | Terbatas | Cocok buat coba import cepat, kurang pas buat multi-folder |
+
 ## Reference
-W3Schools. (n.d.). Java packages & API. W3Schools Online Web Tutorials. https://www.w3schools.com/java/java_packages.asp
+- ref 1: W3Schools. (n.d.). Java packages & API. W3Schools Online Web Tutorials. https://www.w3schools.com/java/java_packages.asp
