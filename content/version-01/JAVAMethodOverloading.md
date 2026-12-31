@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Java Method Overloading"
-Group: "Java"
-Sorts: 22
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi penggunaan Method Overloading di Java untuk mendefinisikan beberapa metode dengan nama sama tetapi parameter berbeda."
+date: 2026-12-28
+title: "Java Method Overloading"
+group: "Java"
+sorts: 22
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "dokumentasi penggunaan Method Overloading di Java untuk mendefinisikan beberapa metode dengan nama sama tetapi parameter berbeda."
 ---
 
 ## General
@@ -19,8 +19,6 @@ Beberapa aturan dan variasi utama dalam modul Java Method Overloading meliputi:<
 • Tipe Kembalian (Return Type): Perbedaan pada *return type* saja tanpa mengubah daftar parameter tidak dianggap sebagai *method overloading* yang sah dan akan menyebabkan galat kompilasi.<br>
 
 ## Example
-
-Contain of example of code
 
 ### Code Snippet 1
 ```java
@@ -116,6 +114,12 @@ public class Main {
   }
 }
 ```
+
+## Security and Privacy
+
+- **Ambiguitas pemanggilan method**: Penggunaan parameter bertipe mirip (misalnya `int` vs `long`, atau `Object` vs `String`) berpotensi memicu pemanggilan *overload* yang tidak diharapkan apabila terjadi *type promotion* otomatis, sehingga logika validasi bisa terlewat.
+- **Validasi input konsisten**: Pastikan setiap variasi *method overload* menerapkan validasi dan sanitasi data yang sama agar tidak ada celah keamanan pada salah satu versi method.
+- **Jangan sembunyikan logika sensitif**: Memisahkan perilaku berbeda hanya lewat perbedaan parameter dapat menyulitkan proses *code review* dan audit keamanan.
 
 ## Technical Summary
 • Compile-Time Polymorphism: *Method overloading* merupakan bentuk polimorfisme statis (*compile-time polymorphism*), karena kompiler Java menentukan metode mana yang dipanggil berdasarkan tanda tangan parameter (*method signature*) saat kompilasi.<br>
