@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Java Scope"
-Group: "Java"
-Sorts: 23
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi cakupan aksesibilitas variabel (Scope) dalam Java meliputi Method Scope, Block Scope, dan Loop Scope."
+date: 2026-12-28
+title: "Java Scope"
+group: "Java"
+sorts: 23
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi cakupan aksesibilitas variabel (Scope) dalam Java meliputi Method Scope, Block Scope, dan Loop Scope."
 ---
 
 ## General
@@ -19,8 +19,6 @@ Beberapa jenis cakupan variabel utama dalam modul Java Scope meliputi:<br>
 • Class / Field Scope: Variabel yang dideklarasikan di dalam kelas (di luar metode) dapat diakses oleh seluruh metode di dalam kelas tersebut.<br>
 
 ## Example
-
-Contain of example of code
 
 ### Code Snippet 1
 ```java
@@ -91,6 +89,12 @@ public class Main {
   }
 }
 ```
+
+## Security and Privacy
+
+- **Kebocoran data antar scope**: Hindari mendeklarasikan variabel sensitif (seperti token, password, atau data pribadi) pada *class/global scope* karena dapat diakses atau tertimpa oleh method lain yang tidak semestinya.
+- **Variable shadowing**: Mendeklarasikan variabel lokal dengan nama sama seperti variabel *class* (*shadowing*) dapat menyebabkan kesalahan logika saat pengecekan hak akses atau validasi data.
+- **Prinsip *least privilege***: Selalu batasi *scope* variabel sekecil mungkin (misalnya di dalam blok `if` atau method tertentu) dan bersihkan nilainya bila tidak lagi digunakan.
 
 ## Technical Summary
 • Manajemen Memori Otomatis: Variabel lokal di dalam *method* atau *block scope* disimpan pada memori *stack* dan langsung dibersihkan ketika eksekusi keluar dari kurung kurawal penutup `}`.<br>
