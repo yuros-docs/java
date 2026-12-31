@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29
 title: "Java Variabel"
 group: "Java"
 sorts: 7
 terms: "programing"
-owner: your name
+owner: SITO NUR HANIFAH
 description: "Dokumentasi Java Variabel"
 ---
 ----
@@ -45,9 +45,9 @@ public class Contoh02_PrintDanGabung {
     }
 }
 ```
-```
-### code snipet 2
 
+### code snipet 2
+```
 
 public class Contoh03_MultipleVariables {
     public static void main(String[] args) {
@@ -110,7 +110,7 @@ public class Contoh05_RealLifeMahasiswa {
         System.out.println("Luas    : " + luas + " m2");
     }
 }
-
+```
 ###  code snipet  5
 
 ```
@@ -135,7 +135,7 @@ public class Contoh01_VariabelDasar {
 }
 
 
-
+```
 ## Security and privacy
 
 1. Lindungi data sensitif. Jangan tulis kata sandi atau data pribadi langsung di kode, dan simpan di variabel hanya selama program memerlukannya.
@@ -162,8 +162,6 @@ tidak memiliki spesifikasi khusus
 Java mendukung int, float, char, boolean, dan String sejak versi 1.0, jadi Anda bisa memakainya di JDK untuk Windows, macOS, dan Linux. Untuk var pada variabel lokal, pakai Java 10 atau yang lebih baru.
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 - [Java Variables (W3Schools)](https://www.w3schools.com/java/java_variables.asp)
 - [Java Print Variables (W3Schools)](https://www.w3schools.com/java/java_variables_print.asp)
 - [Java Multiple Variables (W3Schools)](https://www.w3schools.com/java/java_variables_multiple.asp)
