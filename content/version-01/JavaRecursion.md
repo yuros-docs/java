@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Java Recursion"
-Group: "Java"
-Sorts: 24
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi teknik pemrograman rekursi (Recursion) di Java beserta kondisi berhenti (Halting Condition)."
+date: 2026-12-28
+title: "Java Recursion"
+group: "Java"
+sorts: 24
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi teknik pemrograman rekursi (Recursion) di Java beserta kondisi berhenti (Halting Condition)."
 ---
 
 ## General
@@ -18,8 +18,6 @@ Beberapa konsep dan komponen utama dalam modul Java Recursion meliputi:<br>
 • Call Stack: Struktur tumpukan memori yang menyimpan status dan nilai parameter setiap kali pemanggilan rekursif terjadi hingga mencapai kondisi berhenti.<br>
 
 ## Example
-
-Contain of example of code
 
 ### Code Snippet 1
 ```java
@@ -110,6 +108,12 @@ public class Main {
   }
 }
 ```
+
+## Security and Privacy
+
+- **Risiko *StackOverflowError* (DoS)**: Rekursi tanpa *base case* yang kuat atau dengan input kedalaman berlebihan dari pengguna dapat memenuhi *call stack* dan menyebabkan aplikasi *crash* (*Denial of Service*).
+- **Validasi batas kedalaman**: Selalu batasi jumlah maksimum pemanggilan rekursif (atau pertimbangkan solusi iteratif) jika kedalaman rekursi dipengaruhi oleh input eksternal.
+- **Konsumsi memori sensitif**: Setiap pemanggilan rekursif menyimpan salinan parameter dan variabel lokal di *stack frame*; hindari meneruskan data sensitif berukuran besar berulang kali ke dalam fungsi rekursif.
 
 ## Technical Summary
 • Risiko StackOverflowError: Setiap pemanggilan rekursif mengalokasikan bingkai (*frame*) baru pada memori *JVM Call Stack*; jika kondisi berhenti tidak pernah tercapai atau kedalaman rekursi terlalu besar, program akan berhenti dengan galat `StackOverflowError`.<br>
