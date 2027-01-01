@@ -44,7 +44,7 @@ variabel myInt memiliki tipe data int dengan nilai 9. Kemudian, nilai tersebut d
 Java akan mengubah nilai tersebut secara otomatis dari 9 menjadi 9.0.
 
 # example
-### Code Snippet 1 - Mengubah Umur Menjadi Tipe Data Double
+### Code Snippet 1
 Java
 
 int umur = 20;
@@ -58,7 +58,7 @@ Umur: 20
 Umur dalam double: 20.0
 
 Pada contoh ini, saya membuat variabel umur dengan tipe data int dan nilai 20. Kemudian, nilainya dimasukkan ke variabel umurDesimal yang menggunakan tipe data double. Java akan mengubahnya secara otomatis menjadi 20.0.
-### Code Snippet 2 - Mengubah Harga Barang Menjadi Double
+### Code Snippet 2 - 
 Java
 
 int harga = 15000;
@@ -96,7 +96,7 @@ Output:
 Pada contoh tersebut, variabel myDouble memiliki nilai 9.78 dengan tipe data double. Kemudian, nilainya diubah menjadi tipe data int menggunakan (int).
 
 Karena tipe data int tidak menyimpan angka di belakang koma, nilai 9.78 berubah menjadi 9. Jadi, angka desimalnya dihilangkan, bukan dibulatkan.
-### Code Snippet 3 - Mengubah Nilai Desimal Menjadi Bilangan Bulat
+### Code Snippet 3 
 Java
 
 double nilai = 87.9;
@@ -109,7 +109,7 @@ Nilai awal: 87.9
 Nilai setelah casting: 87
 
 Pada contoh ini, saya membuat variabel nilai dengan tipe data double dan nilai 87.9. Kemudian, nilai tersebut diubah menjadi int menggunakan (int). Angka di belakang koma akan dihilangkan sehingga hasilnya menjadi 87.
-### Code Snippet 4 -Mengubah Berat Badan Menjadi Bilangan Bulat
+### Code Snippet 4 
 Java
 
 double beratBadan = 52.8;
@@ -153,23 +153,7 @@ Untuk menghitung persentasenya, variabel userScore diubah terlebih dahulu dari t
 Setelah itu, Java menghitung nilai persentase dengan membagi nilai pemain dengan nilai maksimal, kemudian mengalikannya dengan 100.
 
 Hasil akhirnya adalah 84.6%.
-## Attribute
-Beberapa elemen penting dalam Java Type Casting:
-
-Type Casting: Proses mengubah suatu tipe data menjadi tipe data lainnya.
-
-Widening Casting: Konversi tipe data yang lebih kecil ke tipe data yang lebih besar secara otomatis.
-
-Narrowing Casting: Konversi tipe data yang lebih besar ke tipe data yang lebih kecil secara manual.
-
-Automatic Casting: Proses konversi yang dilakukan secara otomatis oleh Java.
-
-Manual Casting: Proses konversi yang dilakukan dengan menuliskan tipe data tujuan di dalam tanda kurung.
-
-(int): Contoh penulisan casting untuk mengubah nilai menjadi int.
-
-(double): Contoh penulisan casting untuk mengubah nilai menjadi double.
-## Code Snippet 5 - Menghitung Rata-Rata Nilai Siswa
+## Code Snippet 5 
 Java
 
 int nilai1 = 80;
@@ -190,6 +174,23 @@ Nilai 3: 90
 Rata-rata nilai: 85.0
 
 Pada contoh ini, saya menghitung rata-rata dari tiga nilai siswa. Semua nilai awalnya menggunakan tipe data int. Kemudian, hasil penjumlahan diubah menjadi double sebelum dibagi 3. Tujuannya agar hasil perhitungan dapat menampilkan angka desimal jika diperlukan.
+
+## Attribute
+Beberapa elemen penting dalam Java Type Casting:
+
+Type Casting: Proses mengubah suatu tipe data menjadi tipe data lainnya.
+
+Widening Casting: Konversi tipe data yang lebih kecil ke tipe data yang lebih besar secara otomatis.
+
+Narrowing Casting: Konversi tipe data yang lebih besar ke tipe data yang lebih kecil secara manual.
+
+Automatic Casting: Proses konversi yang dilakukan secara otomatis oleh Java.
+
+Manual Casting: Proses konversi yang dilakukan dengan menuliskan tipe data tujuan di dalam tanda kurung.
+
+(int): Contoh penulisan casting untuk mengubah nilai menjadi int.
+
+(double): Contoh penulisan casting untuk mengubah nilai menjadi double.
 
 ## Security and Privacy
 
@@ -229,24 +230,17 @@ Konversi double menjadi int akan menghilangkan angka di belakang koma, bukan mem
 Setiap tipe data memiliki rentang nilai dan tingkat ketelitian yang berbeda.
 
 ## Compatibility
-
 Java Type Casting merupakan fitur bawaan bahasa pemrograman Java sehingga dapat digunakan pada lingkungan yang mendukung Java.
 
-Kompatibilitasnya meliputi:
-
-Java Compiler: Mendukung proses kompilasi kode yang menggunakan Type Casting.
-
-Java Runtime Environment (JRE): Mendukung eksekusi program Java yang menggunakan Type Casting.
-
-Primitive Data Types: Dapat digunakan pada tipe data primitif seperti byte, short, char, int, long, float, dan double.
-
-Java IDE: Dapat digunakan pada berbagai IDE Java, seperti NetBeans, IntelliJ IDEA, dan Eclipse.
-
-Java Development Kit (JDK): Mendukung penulisan, kompilasi, dan pengembangan program Java yang menggunakan Type Casting.
+Java Compiler	Mendukung proses kompilasi kode program yang menggunakan Type Casting.
+Java Runtime Environment (JRE)	Mendukung eksekusi program Java yang menggunakan Type Casting.
+Primitive Data Types	Dapat digunakan pada tipe data primitif seperti byte, short, char, int, long, float, dan double.
+Java IDE	Dapat digunakan pada berbagai IDE Java, seperti NetBeans, IntelliJ IDEA, dan Eclipse.
+Java Development Kit (JDK)	Mendukung penulisan, kompilasi, dan pengembangan program Java yang menggunakan Type Casting.
 
 ## Reference
-W3Schools - Java Type Casting
+Oracle. (n.d.). Primitive data types. https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
 
-Oracle - Java Language Basics
+Oracle. (n.d.). The Java language basics. https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html
 
-Oracle - Primitive Data Types
+W3Schools. (n.d.). Java type casting. https://www.w3schools.com/java/java_type_casting.asp
