@@ -249,8 +249,8 @@ Setelah itu, satu orang keluar dari ruangan. Dengan menggunakan operator decreme
 
 Jadi, jumlah orang yang masih berada di dalam ruangan adalah 2 orang.
 
-# Example JAVA ARITHMETIC OPERATORS
-### Code Snippet 1 - Penjumlahan (Addition)
+## Example 
+### Code Snippet 1
 Program ini digunakan untuk menjumlahkan dua bilangan menggunakan operator +.
 Java
 
@@ -269,7 +269,7 @@ Output :
 Hasil penjumlahan: 25
 
 Variabel angka1 dan angka2 dijumlahkan menggunakan operator +, sehingga hasilnya adalah 25.
-### Code Snippet 2 - Pengurangan (Subtraction)
+### Code Snippet 2 
 Program ini digunakan untuk mengurangi dua bilangan menggunakan operator -.
 Java
 
@@ -288,7 +288,7 @@ Output :
 Sisa uang: 30000
 
 Uang sebesar 50.000 dikurangi biaya belanja sebesar 20.000, sehingga tersisa 30.000.
-### Code Snippet 3 - Perkalian (Multiplication)
+### Code Snippet 3 
 Program ini digunakan untuk mengalikan dua bilangan menggunakan operator *.
 Java
 
@@ -307,7 +307,7 @@ Output :
 Total harga: 20000
 
 Harga satu barang sebesar 5.000 dikalikan dengan jumlah barang sebanyak 4, sehingga totalnya 20.000.
-### Code Snippet 4 - Pembagian (Division)
+### Code Snippet 4 
 Program ini digunakan untuk membagi dua bilangan menggunakan operator /.
 Java
 
@@ -326,7 +326,7 @@ Output :
 Nilai rata-rata: 60
 
 Total nilai 300 dibagi dengan 5 mata pelajaran, sehingga diperoleh rata-rata 60.
-### Code Snippet 5 - Modulus (Sisa Pembagian)
+### Code Snippet 5
 Program ini digunakan untuk mencari sisa hasil pembagian menggunakan operator %.
 Java
 
@@ -393,8 +393,8 @@ System.out.println("Total savings: " + savings);
 Output :
 Total savings: 150
 
-## Example Assignment Operators
-### Code Snippet 1 - Memberikan Nilai (=)
+## Example
+### Code Snippet 1
 Digunakan untuk memberikan nilai ke dalam sebuah variabel.
 
 Java
@@ -404,7 +404,7 @@ System.out.println(umur);
 
 Output : 
 17
-### Code Snippet 2 - Menambahkan Nilai (+=)
+### Code Snippet 2 
 Digunakan untuk menambahkan angka ke nilai variabel sebelumnya
 
 Java
@@ -414,7 +414,7 @@ Digunakan untuk menambahkan angka ke nilai variabel sebelumnya
 
 Output :
 15000
-### Code Snippet 3 - Mengurangi Nilai (-=)
+### Code Snippet 3 
 Digunakan untuk mengurangi nilai variabel dengan angka tertentu.
 
 Java
@@ -425,7 +425,7 @@ System.out.println(saldo);
 
 Output : 
 40000
-### Code Snippet 4 - Mengalikan Nilai (*=)
+### Code Snippet 4
 Digunakan untuk mengalikan nilai variabel dengan angka tertentu.
 
 Java
@@ -436,7 +436,7 @@ System.out.println(jumlah);
 
 Output :
 15
-### Code Snippet 5 - Membagi Nilai (/=)
+### Code Snippet 5 
 Digunakan untuk membagi nilai variabel dengan angka tertentu.
 
 Java
@@ -504,8 +504,8 @@ true
 
 Hasil pertama false karena panjang password hanya 5 karakter, belum mencapai batas minimal 8 karakter. Sedangkan hasil kedua true karena 5 memang kurang dari 8.
 
-# Example Comparison Operators
-### Code Snippet 1 - Equal to (==)
+## Example
+### Code Snippet 1 
 Digunakan untuk memeriksa apakah dua nilai memiliki angka yang sama.
 
 Java
@@ -517,7 +517,7 @@ System.out.println(a == b);
 
 Output : 
 True
-### Code Snippet 2 - Not Equal (!=)
+### Code Snippet 2 
 Digunakan untuk memeriksa apakah dua nilai berbeda.
 
 Java
@@ -529,7 +529,7 @@ System.out.println(a != b);
 
 Output :
 True
-### Code Snippet 3 - Greater Than (>)
+### Code Snippet 3
 Digunakan untuk memeriksa apakah nilai pertama lebih besar dari nilai kedua.
 
 Java
@@ -541,7 +541,7 @@ System.out.println(nilaiA > nilaiB);
 
 Output : 
 True
-### Code Snippet 4 - Less Than (<)
+### Code Snippet 4 
 Digunakan untuk memeriksa apakah nilai pertama lebih kecil dari nilai kedua.
 
 Java
@@ -553,7 +553,7 @@ System.out.println(hargaA < hargaB);
 
 Output : 
 True
-### Code Snippet 5 - Greater Than or Equal To (>=)
+### Code Snippet 5
 Digunakan untuk memeriksa apakah nilai pertama lebih besar atau sama dengan nilai kedua.
 
 Java
@@ -597,8 +597,8 @@ Not logged in: false
 - Has access menghasilkan true karena pengguna sudah login.
 - Not logged in menghasilkan false karena pengguna sudah login.
 
-# Example Logical Operators
-### Code Snippet 1 - Logical AND (&&)
+## Example
+### Code Snippet 1 
 Digunakan untuk memeriksa dua kondisi. Hasilnya true jika kedua kondisi terpenuhi.
 
 Java
@@ -611,7 +611,7 @@ System.out.println(umur >= 18 && tinggi >= 160);
 Output :
 True
 
-### Code Snippet 2 - Logical OR (||)
+### Code Snippet 2 
 Digunakan untuk memeriksa dua kondisi. Hasilnya true jika salah satu kondisi terpenuhi.
 
 Java 
@@ -623,7 +623,7 @@ System.out.println(nilai >= 75 || kehadiran >= 80);
 
 Output :
 True
-### Code Snippet 3 - Logical NOT (!)
+### Code Snippet 3
 Digunakan untuk membalikkan hasil dari suatu kondisi.
 
 Java
@@ -634,7 +634,7 @@ System.out.println(!hujan);
 
 Output : 
 False
-### Code Snippet 4 - Menggabungkan AND dan OR (&& dan ||)
+### Code Snippet 4 
 Digunakan untuk memeriksa beberapa kondisi sekaligus dengan menggabungkan operator AND dan OR.
 
 Java
@@ -646,7 +646,7 @@ System.out.println(nilai >= 75 && tugasSelesai || nilai >= 90);
 
 Output :
 True
-### Code Snippet 5 - Menggabungkan NOT dan AND (! dan &&)
+### Code Snippet 5
 Digunakan untuk memeriksa dua kondisi, sekaligus membalikkan salah satu kondisi.
 
 Java
@@ -712,8 +712,8 @@ Output :
 - 10 - (2 + 5) = 10 - 7 = 3, karena bagian di dalam tanda kurung dikerjakan terlebih dahulu.
 Tanda kurung selalu memiliki prioritas paling tinggi. Gunakan tanda kurung untuk mengatur bagian mana yang ingin dihitung terlebih dahulu.
 
-# Example Java Operator Precedence
-### Code Snippet 1 - Perkalian Sebelum Penjumlahan
+## Example
+### Code Snippet 1 
 Perkalian dikerjakan lebih dahulu daripada penjumlahan.
 
 Java 
@@ -723,7 +723,7 @@ System.out.println(hasil);
 
 Output : 
 11
-### Code Snippet 2 - Pembagian Sebelum Pengurangan
+### Code Snippet 2 
 Pembagian dikerjakan lebih dahulu daripada pengurangan.
 
 Java
@@ -733,7 +733,7 @@ System.out.println(hasil);
 
 Output :
 16
-### Code Snippet 3 - Menggunakan Tanda Kurung
+### Code Snippet 3 
 Tanda kurung membuat operasi di dalamnya dikerjakan terlebih dahulu.
 
 Java
@@ -743,7 +743,7 @@ System.out.println(hasil);
 
 Output :
 16
-### Code Snippet 4 - Penjumlahan dan Pengurangan
+### Code Snippet 4
 Jika operator memiliki tingkat prioritas yang sama, perhitungan dilakukan dari kiri ke kanan.
 
 Java
@@ -753,7 +753,7 @@ System.out.println(hasil);
 
 Output :
 20
-### Code Snippet 5 - Menggabungkan Beberapa Operator
+### Code Snippet 5
 Java akan mengerjakan perkalian terlebih dahulu, kemudian penjumlahan dan pengurangan.
 
 Java
@@ -776,8 +776,8 @@ Di dalam main(), lakukan langkah-langkah berikut:
 4. Tampilkan hasil total biaya menggunakan System.out.println().
 Petunjuk: Gunakan operator penjumlahan (+) untuk menghitung total harga.
 
-# Example Java Operators Code Challenge
-### Code Snippet 1 - Menghitung Total Harga Barang
+## Example
+### Code Snippet 1
 Program ini digunakan untuk menghitung jumlah uang yang harus dibayar ketika membeli barang, termasuk biaya pengirimannya.
 
 Java 
@@ -797,7 +797,7 @@ Output :
 Total cost: 60000
 
 Variabel itemPrice berisi harga barang sebesar 50.000, sedangkan shippingCost berisi biaya pengiriman sebesar 10.000. Kedua nilai tersebut dijumlahkan menggunakan operator +, kemudian hasilnya disimpan ke dalam variabel sum. Jadi, total uang yang harus dibayar adalah 60.000.
-### Code Snippet 2 - Menghitung Total Harga Dua Barang
+### Code Snippet 2
 Program ini digunakan untuk menjumlahkan harga dua barang yang dibeli.
 
 Java
@@ -817,7 +817,7 @@ Output :
 Total price: 40000
 
 Variabel itemPrice berisi harga barang pertama sebesar 25.000 dan secondItem berisi harga barang kedua sebesar 15.000. Kedua harga tersebut dijumlahkan, sehingga total harga yang harus dibayar adalah 40.000.
-### Code Snippet 3 - Menghitung Total Belanja
+### Code Snippet 3 
 Program ini digunakan untuk menghitung total belanja dari dua jenis barang yang berbeda.
 
 Java
@@ -837,7 +837,7 @@ Output :
 Total shopping: 40000
 
 Variabel foodPrice menyimpan harga makanan sebesar 30.000, sedangkan drinkPrice menyimpan harga minuman sebesar 10.000. Kedua harga tersebut dijumlahkan untuk mendapatkan total belanja sebesar 40.000.
-### Code Snippet 4 - Menghitung Total Uang Tabungan
+### Code Snippet 4 
 Program ini digunakan untuk mengetahui jumlah tabungan setelah mendapatkan tambahan uang.
 
 Java
@@ -857,7 +857,7 @@ Output :
 Total savings: 150000
 
 Variabel savings berisi uang tabungan sebesar 100.000, kemudian ada tambahan uang sebesar 50.000 yang disimpan dalam additionalMoney. Kedua nilai tersebut dijumlahkan sehingga total tabungan sekarang menjadi 150.000.
-### Code Snippet 5 - Menghitung Total Biaya Makan
+### Code Snippet 5 
 Program ini digunakan untuk menghitung total biaya makan berdasarkan harga makanan dan minuman yang dipesan.
 
 Java
@@ -940,27 +940,19 @@ Operator Precedence menentukan urutan pengerjaan operasi dalam sebuah ekspresi.
 Tanda kurung () dapat digunakan untuk menentukan operasi yang harus dikerjakan terlebih dahulu.
 
 ## Compatibility
-
 Java Operators merupakan fitur bawaan bahasa pemrograman Java sehingga dapat digunakan pada lingkungan yang mendukung Java.
 
-Kompatibilitasnya meliputi:
-
-Java Compiler: Memproses penggunaan operator saat kode Java dikompilasi.
-
-Java Runtime Environment (JRE): Mendukung eksekusi program Java yang menggunakan operator.
-
-Java Development Kit (JDK): Mendukung penulisan, kompilasi, dan pengembangan program Java.
-
-Java IDE: Dapat digunakan pada berbagai IDE Java, seperti NetBeans, IntelliJ IDEA, dan Eclipse.
-
-Primitive Data Types: Sebagian besar operator dapat digunakan pada tipe data primitif sesuai aturan dan jenis operasinya.
-
-Boolean: Comparison Operators dan Logical Operators digunakan untuk menghasilkan atau mengolah nilai Boolean.
+ava Compiler	Memproses penggunaan operator saat kode Java dikompilasi.
+Java Runtime Environment (JRE)	Mendukung eksekusi program Java yang menggunakan operator.
+Java Development Kit (JDK)	Mendukung penulisan, kompilasi, dan pengembangan program Java.
+Java IDE	Dapat digunakan pada berbagai IDE Java, seperti NetBeans, IntelliJ IDEA, dan Eclipse.
+Primitive Data Types	Sebagian besar operator dapat digunakan pada tipe data primitif sesuai aturan dan jenis operasinya.
+Boolean	Comparison Operators dan Logical Operators digunakan untuk menghasilkan atau mengolah nilai Boolean.
 
 ## Reference
-W3Schools - Java Operators
+W3Schools. (n.d.). Java arithmetic operators. https://www.w3schools.com/java/java_operators.asp
 
-W3Schools - Java Arithmetic Operators
+W3Schools. (n.d.). Java operators. https://www.w3schools.com/java/java_operators.asp
 
 W3Schools - Java Assignment Operators
 
